@@ -53,7 +53,7 @@
 
 .categoryContainer img {
     width: 4.6875vw;
-      transition: transform 0.3s ease;
+    transition: transform 0.3s ease;
 
 }
 
@@ -71,11 +71,11 @@
   overflow: hidden;
   max-height: 0;
   opacity: 0;
-  transition: all 0.4s ease;
+  transition: all 0.6s ease;
 }
 
 .show {
-  max-height: 100%; /* adjust if content is large */
+  max-height: 2000px; /* adjust if content is large */
   opacity: 1;
   padding: 1vw 0;
 }

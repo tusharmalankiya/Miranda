@@ -2,7 +2,8 @@ import styles from "./ServicesSection.module.css";
 import Paragraph from "./../../components/ui/Paragraph";
 import trophyImg from "./../../assets/images/services/trophy.png";
 import xIcon from "./../../assets/images/services/x.svg";
-import closedIcon from "./../../assets/images/aboutPage/closedIcon.png";
+import openedIcon from "./../../assets/images/aboutPage/openedIcon.png";
+import { useEffect, useRef, useState } from "react";
 
 const ServicesSection = () => {
     return (<>
@@ -23,24 +24,24 @@ const ServicesSection = () => {
                     />
                 </aside>
                 <div className={styles.services}>
-                    <ServiceCard num={`01`} 
-                    heading={`UI/UX Design`} 
-                    content={`Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis.`}
+                    <ServiceCard num={`01`}
+                        heading={`UI/UX Design`}
+                        content={`Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis.`}
                     />
                     <ServiceCard
-                    num={`02`}
-                    heading={`Brand Identity`}
-                    content={`Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis.`}
+                        num={`02`}
+                        heading={`Brand Identity`}
+                        content={`Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis.`}
                     />
                     <ServiceCard
-                    num={`03`}
-                    heading={`Logo Design`}
-                    content={`Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis.`}
+                        num={`03`}
+                        heading={`Logo Design`}
+                        content={`Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis.`}
                     />
                     <ServiceCard
-                    num={`04`}
-                    heading={`Social Media`}
-                    content={`Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis.`}
+                        num={`04`}
+                        heading={`Social Media`}
+                        content={`Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis.`}
                     />
                 </div>
             </div>
@@ -52,18 +53,40 @@ export default ServicesSection;
 
 
 const ServiceCard = ({ num, heading, content }) => {
+    const [isOpen, setIsOpen] = useState(true);
+    const [height, setHeight] = useState(0);
+    const contentRef = useRef(null);
+
+    useEffect(() => {
+        if (isOpen) {
+            setHeight(contentRef.current.scrollHeight);
+        } else {
+            setHeight(0);
+        }
+    }, [isOpen]);
+
     return (<>
         <div className={styles.cardContainer}>
-            <div className={styles.cardHeadingContainer}>
+            <div className={styles.cardHeadingContainer} onClick={() => setIsOpen((prev) => !prev)}>
                 <span className={styles.num}>{num}</span>
                 <div className={styles.cardHeading}>
                     <h2>{heading}</h2>
-                    <img src={closedIcon} alt="icon" />
+                    <img src={openedIcon} alt="icon"
+                        className={isOpen ? styles.rotateDown : styles.rotateUp}
+                    />
                 </div>
             </div>
-            <p>
-                {content}
-            </p>
+            <div
+                ref={contentRef}
+                className={styles.cardContent}
+                style={{
+                    maxHeight: `${height}px`,
+                    opacity: isOpen ? 1 : 0,
+                    paddingBottom: isOpen ? "1vw" : "0",
+                }}
+            >
+                <p>{content}</p>
+            </div>
         </div>
 
     </>)
