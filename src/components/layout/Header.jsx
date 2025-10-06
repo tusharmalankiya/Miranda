@@ -1,6 +1,7 @@
 import logo from './../../assets/images/logo.svg';
-import bars from './../../assets/images/bars.svg';
+// import bars from './../../assets/images/bars.svg';
 import styles from "./Header.module.css";
+import HamburgerMenu from '../ui/HamburgerMenu';
 
 const Header = () => {
     return (
@@ -11,7 +12,10 @@ const Header = () => {
                     <img src={logo} alt="logo" />
                     <div className={styles.menuLogoContainer}>
                         <span>Menu</span>
-                        <img className={styles.barsIcon} src={bars} alt="hamburger menu" />
+                        <HamburgerMenu />
+                        {/* <div className={styles.menuContainer}>  
+                            <img className={styles.barsIcon} src={bars} alt="hamburger menu" />
+                        </div> */}
                     </div>
                 </div>
             </header>

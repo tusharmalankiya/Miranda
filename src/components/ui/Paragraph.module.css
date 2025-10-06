@@ -39,12 +39,12 @@
 
 
     .container p {
-        font-size: 10px;
+               font-size: 26px;
     }
 
     .initial {
         margin-right: 4px;
-        font-size: 26px;
+       font-size: 70px;
         padding-top: 2px;
     }
 

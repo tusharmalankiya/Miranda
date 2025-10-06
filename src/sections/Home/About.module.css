@@ -25,7 +25,7 @@
   padding-bottom: 0%;
 }
 
-.about-left {
+.aboutLeft {
   /* width: 25vw; */
   display: flex;
   flex-direction: column;
@@ -40,7 +40,7 @@
   }
 }
 
-.about-middle {
+.aboutMiddle {
   flex-basis: auto;
   display: flex;
   flex-direction: column;
@@ -49,7 +49,7 @@
 }
 
 
-.middle-button {
+.middleButton {
   border: 1px solid var(--black);
   display: flex;
   flex-direction: row;
@@ -64,26 +64,26 @@
 
 }
 
-.middle-button img {
+.middleButton img {
   width: 120px;
   /* height: 5px; */
 }
 
-.about-left {
+.aboutLeft {
   border-right: 1px solid var(--black);
 }
 
-.about-middle {
+.aboutMiddle {
   padding: 0 30px;
   border-right: 1px solid var(--black);
 }
 
-.about-middle h2 {
+.aboutMiddle h2 {
   background: var(--bg-color);
   color: var(--black);
 }
 
-.about-right {
+.aboutRight {
   padding-left: 30px;
   display: flex;
   flex-direction: column;
@@ -99,39 +99,51 @@
 
 /* Extra small devices (portrait phones, <576px) */
 @media (max-width: 575.98px) {
+  .about{
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
   .about h2 {
-    font-size: 14px;
+font-size: 54px !important;
     width: 100%;
-    padding-top: 4px;
+    /* padding-top: 4px; */
   }
 
-  .about-right h2 {
+  .aboutRight h2 {
     font-size: 13px;
+
   }
 
-  .about-left {
+  .aboutLeft, .aboutMiddle, .aboutRight{
+    border: none;
+  }
+
+  .aboutLeft {
     gap: 4px;
     padding-right: 5px;
   }
 
-  .about-middle {
-    padding: 0 5px;
+  .aboutMiddle {
+    padding: 5px;
   }
 
-  .about-right {
+  .aboutRight {
     padding-left: 5px;
     gap: 4px;
   }
 
-  .about .middle-button img {
+
+
+  .about .middleButton img {
     width: 20px;
   }
 
-  .middle-button span {
-    font-size: 12px;
+  .middleButton span {
+    font-size: 40px;
   }
 
-  .middle-button {
+  .middleButton {
     padding: 8px;
     padding-bottom: 6px;
   }
@@ -146,34 +158,34 @@
     padding-top: 6px;
   }
 
-  .about-right h2 {
+  .aboutRight h2 {
     font-size: 20px;
   }
 
 
-  .about-left {
+  .aboutLeft {
     gap: 8px;
     padding-right: 10px;
   }
 
-  .about-middle {
+  .aboutMiddle {
     padding: 0 10px;
   }
 
-  .about-right {
+  .aboutRight {
     padding-left: 10px;
     gap: 8px;
   }
 
-  .about .middle-button img {
+  .about .middleButton img {
     width: 30px;
   }
 
-  .middle-button span {
+  .middleButton span {
     font-size: 16px;
   }
 
-  .middle-button {
+  .middleButton {
     padding: 10px;
     padding-bottom: 10px;
   }
@@ -190,28 +202,28 @@
   }
 
 
-  .about-left {
+  .aboutLeft {
     gap: 10px;
     padding-right: 10px;
   }
 
-  .about-middle {
+  .aboutMiddle {
     padding: 0 10px;
   }
 
-  .about-right {
+  .aboutRight {
     padding-left: 10px;
   }
 
-  .about .middle-button img {
+  .about .middleButton img {
     width: 42px;
   }
 
-  .middle-button span {
+  .middleButton span {
     font-size: 20px;
   }
 
-  .middle-button {
+  .middleButton {
     padding: 14px;
     padding-bottom: 12px;
   }
@@ -225,28 +237,28 @@
     padding-top: 10px;
   }
 
-  .about-left {
+  .aboutLeft {
     padding-right: 15px;
   }
 
-  .about-middle {
+  .aboutMiddle {
     padding: 0 15px;
   }
 
-  .about-right {
+  .aboutRight {
     padding-left: 15px;
   }
 
-  .about-right h2 {
+  .aboutRight h2 {
     font-size: 3.6vw;
     padding-top: 10px;
   }
 
-  .middle-button img {
+  .middleButton img {
     width: 64px;
   }
 
-  .about .middle-button {
+  .about .middleButton {
     font-size: 28px;
   }
 
@@ -260,27 +272,27 @@
     font-size: 4.2vw;
   }
 
-  .about-left {
+  .aboutLeft {
     padding-right: 20px;
   }
 
-  .about-middle {
+  .aboutMiddle {
     padding: 0 20px;
   }
 
-  .about-right {
+  .aboutRight {
     padding-left: 20px;
   }
 
-  .about-right h2 {
+  .aboutRight h2 {
     font-size: 3.6vw;
   }
 
-  .middle-button img {
+  .middleButton img {
     width: 70px;
   }
 
-  .about .middle-button {
+  .about .middleButton {
     font-size: 32px;
   }
 }
@@ -291,11 +303,11 @@
     font-size: 4.2vw;
   }
 
-  .about-right h2 {
+  .aboutRight h2 {
     font-size: 3.6vw;
   }
 
-  .middle-button img {
+  .middleButton img {
     width: 90px;
   }
 

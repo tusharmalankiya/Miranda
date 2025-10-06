@@ -18,6 +18,8 @@
 .topAwardsRow h2{
     font-size: 21vw;
     line-height: 20vw;
+        position: relative;
+    top: -0.05em;
 }
 
 .topAwardsRow img{
@@ -45,12 +47,15 @@
     gap: 0.5vw;
     height: 15vw;
     overflow: hidden;
+       
 }
 
 .leftAwardsBlock .firstRow h2{
     font-size: 21vw;
     line-height: 20vw;
     letter-spacing: -0.02em;
+        position: relative;
+    top: -0.05em;
 }
 
 .leftAwardsBlock .firstRow img{

@@ -36,13 +36,10 @@
 /* Extra small devices (portrait phones, <576px) */
 @media (max-width: 575.98px) {
   h2 {
-    font-size: 14px;
+    /* font-size: 54px; */
     width: 100%;
     padding-top: 4px;
   }
-
-
-
 
   .titleContainer {
     gap: 3px;
@@ -50,11 +47,14 @@
   }
 
   .titleContainer h2 {
-    font-size: 18px;
+    font-size: 54px;
+    position: relative;
+    top: -0.2em;
+
   }
 
   .titleContainer .tag {
-    font-size: 6px;
+    font-size: 18px;
     padding: 3px;
     padding-bottom: 1px;
     margin-top: 6px;
