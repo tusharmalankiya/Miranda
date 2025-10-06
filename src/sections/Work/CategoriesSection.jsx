@@ -15,9 +15,9 @@ const CategoriesSection = () => {
             </div>
             <div className={styles.container}>
                 <Category categoryTitle="Year 2022" categoryImage={openedIcon} Component={CardsSection} status={true} />
-                <Category categoryTitle="Year 2021" categoryImage={closedIcon} status={false} />
-                <Category categoryTitle="Year 2020" categoryImage={closedIcon} status={false} />
-                <Category categoryTitle="Year 2019" categoryImage={closedIcon} status={false} />
+                <Category categoryTitle="Year 2021" categoryImage={closedIcon} Component={CardsSection} status={false} />
+                <Category categoryTitle="Year 2020" categoryImage={closedIcon} Component={CardsSection} status={false} />
+                <Category categoryTitle="Year 2019" categoryImage={closedIcon} Component={CardsSection} status={false} />
             </div>
         </div>
     </>)

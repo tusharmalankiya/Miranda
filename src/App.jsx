@@ -14,8 +14,8 @@ function App() {
    useEffect(() => {
     const lenis = new Lenis({
       smooth: true,
-      lerp: 0.1, // scroll speed (lower = smoother)
-      duration: 1.2, // how long the scroll should take
+      lerp: 0.1,
+      duration: 1.2,
     });
 
     function raf(time) {

@@ -24,9 +24,9 @@ const Awards = () => {
                     Component={AwardCardsSection}
                     status={true}
                 />
-                <Category categoryTitle="The Fwa" />
-                <Category categoryTitle="conneslions" />
-                <Category categoryTitle="DDA" />
+                <Category categoryTitle="The Fwa" Component={AwardCardsSection} />
+                <Category categoryTitle="conneslions" Component={AwardCardsSection} />
+                <Category categoryTitle="DDA" Component={AwardCardsSection} />
             </div>
 
         </section>

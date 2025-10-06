@@ -1,5 +1,6 @@
 .categoryWrapper{
     border-top: 1px solid var(--black);
+    transition: all 0.3s ease;
 }
 
 .categoryContainer {
@@ -7,6 +8,12 @@
     justify-content: space-between;
     align-items: center;
     padding: 2.125vw 0;
+     cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.categoryContainer:hover {
+  background: rgba(0, 0, 0, 0.03);
 }
 
 .categoryWrapper:last-child {
@@ -46,4 +53,35 @@
 
 .categoryContainer img {
     width: 4.6875vw;
+      transition: transform 0.3s ease;
+
+}
+
+/* rotate animation */
+.rotateUp {
+  transform: rotate(180deg);
+}
+
+.rotateDown {
+  transform: rotate(0deg);
+}
+
+/* content section (hidden/shown smoothly) */
+.contentWrapper {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.show {
+  max-height: 100%; /* adjust if content is large */
+  opacity: 1;
+  padding: 1vw 0;
+}
+
+.hide {
+  max-height: 0;
+  opacity: 0;
+  padding: 0;
 }
