@@ -6,6 +6,7 @@ import aboutRight from "./../../assets/images/about-right.png"
 import FrontArrow from "./../../assets/images/frontArraw.svg"
 import BackArrow from "./../../assets/images/backArraw.svg"
 import Paragraph from "../../components/ui/Paragraph";
+import TitleCumTag from "../../components/ui/TitleCumTag";
 
 
 const About = () => {
@@ -24,10 +25,11 @@ const About = () => {
                     <div>
                         <img src={aboutMiddle} alt="" />
 
-                        <div className="title-heading-container">
+                        {/* <div className="title-heading-container">
                             <h2>aRGOR-haereus</h2>
                             <span className="tag">Latest</span>
-                        </div>
+                        </div> */}
+                        <TitleCumTag title={`aRGOR-haereus`} tag={`Latest`} />
                         <Paragraph 
                         firstPara={`Argor-Heraeus, the world’s largest provider of precious metals along the supply chain. Dive in and explore the Golden Link.`}
                         />

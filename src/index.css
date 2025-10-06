@@ -39,6 +39,11 @@
   --x-margin: 20px;
   --y-margin: 30px;
 }
+/* 
+html{
+    scroll-behavior: smooth;
+
+} */
 
 body{
   max-width: 1920px;

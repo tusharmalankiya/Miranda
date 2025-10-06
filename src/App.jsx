@@ -7,8 +7,28 @@ import Footer from './components/layout/Footer';
 import Work from './pages/Work';
 import Services from './pages/Services';
 import ProjectDetails from './pages/ProjectDetails';
+import Lenis from 'lenis';
+import { useEffect } from 'react';
 
 function App() {
+   useEffect(() => {
+    const lenis = new Lenis({
+      smooth: true,
+      lerp: 0.1, // scroll speed (lower = smoother)
+      duration: 1.2, // how long the scroll should take
+    });
+
+    function raf(time) {
+      lenis.raf(time);
+      requestAnimationFrame(raf);
+    }
+
+    requestAnimationFrame(raf);
+
+    return () => {
+      lenis.destroy();
+    };
+  }, []);
 
   return (
     <>

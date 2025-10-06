@@ -1,0 +1,172 @@
+
+.titleContainer {
+  display: flex;
+  /* align-items: center; */
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.titleContainer h2 {
+  width: fit-content!important;
+  background: transparent;
+  color: var(--black);
+  font-family: var(--font-primary);
+  text-transform: uppercase;
+  line-height: 100%;
+  padding-top: 15px;
+  font-size: 4.6875vw;
+  padding-bottom: 0%;
+}
+
+.titleContainer .tag {
+  margin-top: 16px;
+  font-size: 36px;
+  display: inline;
+  background: #C03F13;
+  color: var(--bg-color);
+  text-transform: uppercase;
+  font-family: var(--font-primary);
+  height: fit-content;
+  padding: 10px;
+  border-radius: 2px;
+  padding-bottom: 0px;
+}
+
+
+/* Extra small devices (portrait phones, <576px) */
+@media (max-width: 575.98px) {
+  h2 {
+    font-size: 14px;
+    width: 100%;
+    padding-top: 4px;
+  }
+
+
+
+
+  .titleContainer {
+    gap: 3px;
+    margin: 10px 0;
+  }
+
+  .titleContainer h2 {
+    font-size: 18px;
+  }
+
+  .titleContainer .tag {
+    font-size: 6px;
+    padding: 3px;
+    padding-bottom: 1px;
+    margin-top: 6px;
+  }
+
+}
+
+/* Small devices (landscape phones, ≥576px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  h2 {
+    font-size: 24px;
+    width: 100%;
+    padding-top: 6px;
+  }
+
+  .titleContainer {
+    gap: 6px;
+    margin: 10px 0;
+  }
+
+  .titleContainer h2 {
+    font-size: 30px;
+  }
+
+  .titleContainer .tag {
+    font-size: 10px;
+    padding: 4px;
+    padding-bottom: 1px;
+    margin-top: 8px;
+  }
+}
+
+/* Medium devices (tablets, ≥768px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+h2 {
+    font-size: 29px;
+    width: 100%;
+    padding-top: 8px;
+  }
+
+.titleContainer {
+    gap: 6px;
+  }
+
+.titleContainer h2 {
+    font-size: 46px;
+  }
+
+  .titleContainer .tag {
+    font-size: 14px;
+    padding: 6px;
+    padding-bottom: 2px;
+    margin-top: 12px;
+  }
+}
+
+/* Large devices (desktops, ≥992px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+ h2 {
+    font-size: 4.2vw;
+    padding-top: 10px;
+  }
+
+  .titleContainer {
+    gap: 10px;
+  }
+
+  .titleContainer h2 {
+    font-size: 56px;
+  }
+
+  .titleContainer .tag {
+    font-size: 22px;
+    padding: 6px;
+    padding-bottom: 2px;
+    margin-top: 12px;
+  }
+}
+
+/* Extra large devices (large desktops, ≥1200px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+
+ h2 {
+    font-size: 4.2vw;
+  }
+
+  .titleContainer h2 {
+    font-size: 66px;
+  }
+
+  .titleContainer .tag {
+    font-size: 28px;
+    padding: 6px;
+    padding-bottom: 2px;
+  }
+}
+
+/* XXL devices (very large screens, ≥1400px) */
+@media (min-width: 1400px) and (max-width: 1919.98px) {
+ h2 {
+    font-size: 4.2vw;
+  }
+
+.titleContainer h2 {
+    font-size: 70px;
+  }
+
+  .titleContainer .tag {
+    font-size: 28px;
+    padding: 6px;
+    padding-bottom: 2px;
+  }
+
+}

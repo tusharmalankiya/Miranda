@@ -1,10 +1,10 @@
 
-import "./Title.css";
+import styles from "./Title.module.css";
 
 const Title = () => {
     return (<>
         <section className="container">
-            <div id="title-container">
+            <div className={styles.titleContainer}>
                 <h1>Miranda</h1>
             </div>
         </section>
