@@ -1,0 +1,12 @@
+.galleryContainer{
+    border-top: 1px solid var(--black);
+    display: flex;
+    overflow: auto;
+    gap: var(--x-margin);
+    align-items: center;
+    padding-top: var(--y-margin);
+}
+
+.galleryContainer img{
+    height: 46.875vw;
+}

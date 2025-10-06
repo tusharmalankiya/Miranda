@@ -1,0 +1,52 @@
+.cardContainer {
+    overflow: hidden;
+    padding:0 1.9270vw;
+    padding-bottom: 4.47916vw;
+    border-right: 1px solid black ;
+
+}
+
+.cardContainer .cardImage {
+    height: 24.21875vw;
+    object-fit: cover;
+    margin-bottom: 1.5625vw;
+    width: 100%;
+    background-repeat: no-repeat;
+    /* background-position: center; */
+
+}
+
+.cardContainer span {
+    font-size: 1.25vw;
+
+    font-family: var(--font-secondary);
+    font-style: normal;
+    font-weight: 300;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 0.2vw;
+}
+
+.cardContainer h3 {
+
+
+    font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+    font-size: 3.64583vw;
+    /* line-height: 80px; */
+    /* identical to box height, or 114% */
+    text-transform: uppercase;
+    margin-bottom: 1.0416vw;
+}
+
+.cardContainer p {
+    margin-top: 1vw;
+    font-family: var(--font-secondary);
+    font-style: normal;
+    font-weight: 300;
+    font-size: 1.4583vw;
+    /* line-height: 36px; */
+    opacity: 0.8;
+
+}

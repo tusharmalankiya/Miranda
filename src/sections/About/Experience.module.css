@@ -1,0 +1,116 @@
+.experienceContainer{
+display: grid;
+    grid-template-columns: auto 65%;
+    overflow: hidden;
+    /* gap: 3%; */
+}
+
+.experienceContainer aside{
+border-right: 1px solid var(--black);
+padding-right:var(--x-margin);
+}
+
+.experienceContainer aside h3{
+    font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+    font-size: 4.9479vw;
+    line-height: 4.53125vw;
+    text-transform: uppercase;
+    background: var(--black);
+    color: var(--bg-color);
+    text-align: center;
+    padding: 1.354vw;
+    padding-bottom: 0.4166vw;
+}
+
+.publicationContainer{
+    padding-left: var(--x-margin)  ;
+}
+.publicationContainer img{
+    height: 9.7vw  ;
+}
+
+.publicationContainer div:first-child{
+    border: none;
+    margin: 0;
+}
+
+
+
+.publicationContainer .publication{
+    display: flex;
+    justify-content: space-between;
+    border-top:1px solid var(--black);
+    height: 5.2083vw;
+    align-items: center;
+}
+
+
+.publication:last-child{
+    border-bottom:1px solid var(--black);
+}
+
+.publication p{
+font-family: var(--font-secondary);
+font-style: normal;
+font-weight: 500;
+font-size: 2.5vw;
+/* line-height: 72px; */
+}
+
+.pubGoTo{
+    display: flex;
+    gap: 0.9375vw;
+    align-items: center;
+}
+
+.publication .pubGoTo span{
+ 
+
+font-family: var(--font-secondary);
+font-style: normal;
+font-weight: 300;
+font-size: 1.302vw;
+/* line-height: 32px; */
+opacity: 0.8;
+}
+
+.pubGoTo img{
+    width: 1.1458vw;
+    height: 1.1458vw;
+}
+
+
+.expCardContainer{
+    padding: 3.0729vw 0;
+    border-bottom: 1px solid var(--black);
+}
+
+.expCardContainer h4{
+font-family: var(--font-secondary);
+font-style: normal;
+font-weight: 500;
+font-size: 3vw;
+margin-bottom: 1.0416vw;
+/* line-height: 56px; */
+}
+.expCardContainer span{
+font-family: var(--font-secondary);
+font-style: normal;
+font-weight: 300;
+font-size: 1.4583vw;
+/* line-height: 36px; */
+display: block;
+margin-bottom: 1.979vw;
+opacity: 0.8;
+}
+.expCardContainer p{
+font-family: var(--font-secondary);
+font-style: normal;
+font-weight: 300;
+font-size: 1.875vw;
+/* line-height: 46px; */
+letter-spacing: -0.04em;
+opacity: 0.8;
+}

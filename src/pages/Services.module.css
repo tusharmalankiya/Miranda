@@ -1,0 +1,4 @@
+.awardsSectionContainer section > div{
+    border-bottom: 1px solid var(--black);
+    padding-bottom: var(--y-margin);
+}

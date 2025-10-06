@@ -1,0 +1,26 @@
+import Category from "../../components/ui/Category";
+import styles from "./CategoriesSection.module.css";
+import closedIcon from "./../../assets/images/aboutPage/closedIcon.png";
+import openedIcon from "./../../assets/images/aboutPage/openedIcon.png";
+import CardsSection from "./CardsSection";
+import MainTitle from "../../components/ui/MainTitle";
+import mainTitleImg from "./../../assets/images/aboutPage/mainTitle.png";
+
+
+const CategoriesSection = () => {
+    return (<>
+        <div className="container">
+            <div className={styles.mainTitleContainer}>
+            <MainTitle mainTitleName="Featured Work" mainTitleImg={mainTitleImg} titleSpan="(06)" />
+            </div>
+            <div className={styles.container}>
+                <Category categoryTitle="Year 2022" categoryImage={openedIcon} Component={CardsSection} status={true} />
+                <Category categoryTitle="Year 2021" categoryImage={closedIcon} status={false} />
+                <Category categoryTitle="Year 2020" categoryImage={closedIcon} status={false} />
+                <Category categoryTitle="Year 2019" categoryImage={closedIcon} status={false} />
+            </div>
+        </div>
+    </>)
+}
+
+export default CategoriesSection;

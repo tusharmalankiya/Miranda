@@ -1,0 +1,49 @@
+.titleContainer>div:first-child {
+    border: none;
+    margin: none;
+}
+
+.cardsContainer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--black);
+    padding-top: var(--y-margin);
+}
+
+.cardContainer:nth-child(even){
+    background: var(--black);
+    color: var(--bg-color);
+}
+
+.cardContainer {
+    border: 1px solid var(--black);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3.541vw;
+    width: 23.4375vw;
+    height: 23.4375vw;
+}
+
+.cardContainer h3 {
+    font-family: var(--font-secondary);
+    font-style: normal;
+    font-weight: 300;
+    font-size: 9.375vw;
+    /* line-height: 180px; */
+    text-transform: uppercase;
+}
+
+.cardContainer h4 {
+    font-family: var(--font-canopee);
+    font-style: normal;
+    font-size: 4.6875vw;
+    font-weight: 400;
+    /* line-height: 91px; */
+    text-transform: uppercase;
+    text-align: center;
+
+
+
+}

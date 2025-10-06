@@ -1,0 +1,129 @@
+.cardsContainer {
+    /* border-top: 1px solid var(--black); */
+    /* border-bottom: 1px solid var(--black); */
+    /* padding: var(--y-margin) 0; */
+    display: grid;
+    grid-template-columns: 50% 50%;
+    border-collapse: collapse;
+}
+
+.cardsContainer>div {
+    /* border-bottom: 1px solid var(--black); */
+    /* padding-bottom: var(--y-margin); */
+    padding: var(--y-margin) 0;
+    border-bottom: 1px solid var(--black);
+}
+
+.cardsContainer>div:nth-last-child(-n+2) {
+    /* border-bottom: 1px solid var(--black); */
+    /* padding-bottom: var(--y-margin); */
+    /* padding: var(--y-margin) 0; */
+    border-bottom: none;
+}
+
+.cardsContainer>div:nth-child(odd) {
+    padding-right: var(--x-margin);
+    /* border-right: 1px solid var(--black); */
+}
+
+.cardsContainer>div:nth-child(even) {
+    padding-left: var(--x-margin);
+    position: relative;
+    /* overflow: hidden; */
+}
+
+.cardsContainer>div:nth-child(even)::before {
+    content: "";
+    position: absolute;
+    z-index: 100;
+    width: 1px;
+    height: calc(100% - 2*var(--y-margin));
+    left: 0px;
+    top: 50%;
+    bottom: 10%;
+    overflow: hidden;
+    background-color: black;
+    transform: translateY(-50%);
+}
+
+
+.cardContainer img {
+    width: 18.229vw;
+    height: 18.229vw;
+}
+
+
+
+.cardContainer {
+    display: flex;
+    gap: 2.8125vw;
+    padding: 1.0416vw;
+}
+
+/* .cardContainer .contentContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+} */
+
+.cardContainer .contentContainer .top {
+    display: flex;
+    gap: 1.0416vw;
+    margin-bottom: 2.083vw;
+    align-items: center;
+
+}
+
+.cardContainer .contentContainer .top h3 {
+    box-sizing: border-box;
+    font-family: var(--font-domain-display);
+    font-weight: 400;
+    font-style: normal;
+    text-transform: uppercase;
+    background: var(--black);
+    color: var(--bg-color);
+    padding: 0.625vw;
+
+    font-size: 2.083vw;
+    /* line-height: 40px; */
+}
+
+.cardContainer .contentContainer .top p {
+    font-family: var(--font-secondary);
+    font-style: normal;
+    font-weight: 500;
+    border-bottom: 1px solid black;
+    /* border-color: var(--black); */
+    /* text-decoration-line: underline; */
+
+    font-size: 1.666vw;
+    line-height: 1.5625vw;
+
+
+
+}
+
+.cardContainer .contentContainer h2 {
+    font-family: var(--font-primary);
+    font-style: normal;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 2.34375px;
+
+    font-size: 3.125vw;
+    margin-bottom: 2.3958vw;
+    /* line-height: 55px; */
+
+
+
+}
+
+.cardContainer .contentContainer>p {
+    font-family: var(--font-secondary);
+    font-style: normal;
+    font-weight: 300;
+    opacity: 0.8;
+    font-size: 1.4583vw;
+    /* line-height: 36px; */
+
+}

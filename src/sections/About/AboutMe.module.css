@@ -1,0 +1,106 @@
+.aboutMeContainer{
+display: grid;
+grid-template-columns: 50% 50%;
+height: 100%;
+overflow: hidden;
+gap:20px;
+}
+
+aside{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.aboutMeContainer h1{
+    box-sizing: border-box;
+font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+      font-size: 308px;
+    height: 270px;
+    /* line-height: 280px; */
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    background: var(--black);
+    color: var(--bg-color);
+    padding: 24px;
+    /* margin-bottom: 40px; */
+}
+
+.aboutMeContainer p{
+font-family: var(--font-secondary);
+font-style: normal;
+font-weight: 300;
+font-size: 48px;
+line-height: 61px;
+/* letter-spacing: -0.02em; */
+
+color: rgba(29, 29, 27, 0.8);
+
+
+}
+
+.aboutMeContainer img{
+box-sizing: border-box;
+width: 920px;
+height: 468px;
+object-fit: cover;
+border: 1px solid #1D1D1B;
+}
+
+
+@media (max-width: 1920px){
+    .aboutMeContainer h1{
+                font-size: 16vw;
+        padding: 0.8vw;
+        line-height: 15vw;
+        height: 12.8vw;
+    }
+
+    .aboutMeContainer img{
+            width: 100%;
+    height: 23vw;
+    }
+
+    .aboutMeContainer p{
+        font-size: 2.2vw;
+        line-height: 120%;
+    }
+}
+
+
+
+/* Extra small devices (portrait phones, <576px) */
+@media (max-width: 575.98px) {
+    .aboutMeContainer{
+        gap:5px;
+    }
+ }
+
+/* Small devices (landscape phones, ≥576px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .aboutMeContainer{
+        gap:12px;
+    }
+  }
+
+/* Medium devices (tablets, ≥768px) */
+@media (min-width: 768px) and (max-width: 991.98px) { 
+    .aboutMeContainer{
+        gap:12px;
+    }
+ }
+
+/* Large devices (desktops, ≥992px) */
+@media (min-width: 992px) and (max-width: 1199.98px) { 
+
+ }
+
+/* Extra large devices (large desktops, ≥1200px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {  }
+
+/* XXL devices (very large screens, ≥1400px) */
+@media (min-width: 1400px) {
+  
+}

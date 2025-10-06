@@ -1,0 +1,59 @@
+// import "./AwardsSection.css";
+
+import firstImg from "./../../assets/images/1.png";
+import secondImg from "./../../assets/images/2.png";
+import thirdImg from "./../../assets/images/3.png";
+import styles from "./AwardsSection.module.css";
+
+const AwardsSection = () => {
+    return (<>
+        <section className="container">
+            <div className={styles.awards}>
+                <div className={styles.topAwardsRow}>
+                    <h2>The</h2>
+                    <img src={firstImg} alt="firstImg" />
+                    <h2>Pixel</h2>
+                    <img src={secondImg} alt="secondImg" />
+                </div>
+                <div className={styles.bottomAwardsRow}>
+                    <div className={styles.leftAwardsBlock}>
+                        <div className={styles.firstRow}>
+                            <img src={thirdImg} alt="" />
+                            <h2>Perfect</h2>
+                        </div>
+
+                        <div className={styles.secondRow}>
+                            <div className={`${styles.Awardcard} ${styles.AwardcardType1}`}>
+                                <span className={styles.num}>9</span>
+                                <span className={styles.phrase}>site of the day</span>
+                                <span className={styles.title}>awards</span>
+                            </div>
+                            <div className={`${styles.Awardcard} ${styles.AwardcardType2}`}>
+                                <span className={styles.num}>1</span>
+                                <span className={styles.phrase}>site of the month</span>
+                                <span className={styles.title}>winners</span>
+                            </div>
+                            <div className={`${styles.Awardcard} ${styles.AwardcardType1}`}>
+                                <span className={styles.num}>6</span>
+                                <span className={styles.phrase}>fwa of the day</span>
+                                <span className={styles.title}>awards</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className={styles.rightAwardsBlock}>
+                        <span className={styles.mainTitle}>awwards</span>
+                        <div className={`${styles.Awardcard} ${styles.AwardcardType2}`}>
+                            <span className={styles.num}>8</span>
+                            <span className={styles.phrase}>acclaimed</span>
+                            <span className={styles.title}>mentions</span>
+                        </div>
+                        <p>Over the past 5+ years, I've teamed up with high-profile clients and partners.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </>)
+}
+
+export default AwardsSection;

@@ -1,0 +1,25 @@
+/* .cardBorderRight{
+    border-right: 1px solid rgba(29, 29, 27, 0.8);
+}
+
+.cardPadLeft{
+    padding-left: 1.9270vw;
+}
+.cardPadRight{
+    padding-right: 1.9270vw;
+} */
+
+.awardCardsContainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    overflow: hidden;
+
+        width: 101.77vw;
+    margin-left: -2%;
+        padding-bottom: 2.125vw;
+
+}
+
+.categoriesContainer > div:first-child{
+    border-top: none;
+}

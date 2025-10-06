@@ -1,0 +1,171 @@
+
+
+.topAwardsRow {
+    font-family: var(--font-primary);
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    overflow: hidden;
+    gap: 20px;
+    height: 282px;
+    margin-bottom: 23px;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+}
+
+.topAwardsRow img {
+    /* height: 0.738em; */
+    height: 282px;
+    width: auto;
+}
+
+.topAwardsRow h2 {
+    line-height: 93%;
+    font-size: 400px;
+}
+
+.bottomAwardsRow {
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+}
+
+
+.leftAwardsBlock .firstRow {
+    display: flex;
+    font-family: var(--font-primary);
+    font-size: 400px;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    height: 0.738em;
+    gap: 20px;
+
+}
+
+.leftAwardsBlock .firstRow h2 {
+    position: relative;
+    font-size: 400px;
+    left: -6px;
+}
+
+.leftAwardsBlock .secondRow {
+    display: flex;
+    margin-top: 23px;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+
+
+.Awardcard {
+    width: 450px;
+    height: 450px;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+    font-family: var(--font-secondary);
+    padding: 70px 0;
+}
+
+.Awardcard1,
+.Awardcard3 {
+    color: var(--bg-color);
+    background: #1D1D1B;
+}
+
+.Awardcard2 {
+    box-sizing: border-box;
+    border: 1px solid #1D1D1B;
+    color: var(--black)
+}
+
+.num {
+    font-size: 180px;
+    width: 95px;
+    height: 180px;
+    font-weight: 300;
+    font-size: 180px;
+    line-height: 180px;
+    text-transform: uppercase;
+}
+
+.phrase {
+    /* width: 253px; */
+    height: 40px;
+    font-weight: 300;
+    font-size: 31px;
+    line-height: 40px;
+    text-transform: uppercase;
+}
+
+.title {
+    /* width: 220px; */
+    height: 91px;
+    font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+    font-size: 90px;
+    line-height: 91px;
+    margin: 20px;
+    text-transform: uppercase;
+}
+
+.rightAwardsBlock {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    /* gap:30px; */
+    justify-content: space-between;
+    align-items: center;
+
+    .main-title {
+        margin-top: 30px;
+        width: 444px;
+        height: 100px;
+        font-family: var(--font-primary);
+        font-style: normal;
+        font-weight: 600;
+        font-size: 150px;
+        line-height: 100px;
+        text-transform: uppercase;
+        color: #1D1D1B;
+    }
+
+    p {
+        /* Over the past 5+ years, I've teamed up with high-profile clients and partners. */
+
+        width: 450px;
+        height: 153px;
+
+
+        font-family: var(--font-secondary);
+        font-style: normal;
+        font-weight: 300;
+        font-size: 40px;
+        line-height: 51px;
+        letter-spacing: -0.04em;
+
+        color: rgba(29, 29, 27, 0.8);
+
+
+    }
+}
+
+
+@media (min-width: 1400px) and (max-width: 1919.98px) { 
+.topAwardsRow {
+    height: 200px;
+}
+
+.topAwardsRow img {
+    /* height: 0.738em; */
+          height: 200px;
+        width: auto;
+}
+
+.topAwardsRow h2 {
+        line-height: 93%;
+        font-size: 286px;
+}
+}

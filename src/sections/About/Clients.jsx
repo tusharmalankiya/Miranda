@@ -1,0 +1,32 @@
+import MainTitle from "../../components/ui/MainTitle";
+import styles from "./Clients.module.css";
+
+const Clients = () => {
+    return (<>
+        <section className="container">
+            <div className={styles.titleContainer}>
+                <MainTitle mainTitleName="Clients & Partners" titleSpan="(06)" />
+                <div className={styles.cardsContainer}>
+                    <div className={styles.cardContainer}>
+                        <h3>1</h3>
+                        <h4>Prada</h4>
+                    </div>
+                    <div className={styles.cardContainer}>
+                        <h3>2</h3>
+                        <h4>Awwwards</h4>
+                    </div>
+                    <div className={styles.cardContainer}>
+                        <h3>3</h3>
+                        <h4>AKQA</h4>
+                    </div>
+                    <div className={styles.cardContainer}>
+                        {/* <h3>1</h3> */}
+                        <h4>And Many More</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </>)
+}
+
+export default Clients;

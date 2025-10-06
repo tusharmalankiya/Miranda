@@ -1,0 +1,116 @@
+.container {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.TopParaContainer {
+    display: flex;
+}
+
+.initial {
+    background: var(--black);
+    color: var(--bg-color);
+    font-size: 150px;
+    padding: 7px;
+    margin-right: 20px;
+    padding-bottom: 0px;
+    font-family: var(--font-primary);
+    font-weight: 600;
+    display: inline;
+    height: 0.858em;
+}
+
+
+.container p {
+    /* display: inline; */
+    font-family: var(--font-secondary);
+    font-weight: 300;
+    font-size: 40px;
+    color: var(--black);
+    opacity: 0.8;
+    letter-spacing: -0.03em;
+}
+
+
+
+/* Extra small devices (portrait phones, <576px) */
+@media (max-width: 575.98px) {
+
+
+    .container p {
+        font-size: 10px;
+    }
+
+    .initial {
+        margin-right: 4px;
+        font-size: 26px;
+        padding-top: 2px;
+    }
+
+}
+
+/* Small devices (landscape phones, ≥576px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+
+
+    .container p {
+        font-size: 16px;
+    }
+
+    .initial {
+        margin-right: 10px;
+        font-size: 42px;
+        padding-top: 2px;
+    }
+
+}
+
+/* Medium devices (tablets, ≥768px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+
+
+    .container p {
+        font-size: 24px;
+    }
+
+    .initial {
+        margin-right: 10px;
+        font-size: 80px;
+        padding-top: 5px;
+    }
+
+}
+
+/* Large devices (desktops, ≥992px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+    .container p {
+        font-size: 28px;
+    }
+
+    .initial {
+        font-size: 88px;
+    }
+}
+
+/* Extra large devices (large desktops, ≥1200px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+
+    .container p {
+        font-size: 2rem;
+    }
+
+    .initial {
+        font-size: 128px;
+    }
+}
+
+/* XXL devices (very large screens, ≥1400px) */
+@media (min-width: 1400px) and (max-width: 1919.98px) {
+    .container p {
+        font-size: 28px;
+    }
+
+}

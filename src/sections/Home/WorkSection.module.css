@@ -1,0 +1,166 @@
+.workSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    overflow: hidden;
+}
+
+.br {
+    border-right: 1px solid var(--black);
+}
+
+.pl {
+    padding-left: 20px;
+}
+
+.pr {
+    padding-right: 20px;
+}
+
+.workCard p {
+    font-family: var(--font-secondary);
+    font-style: normal;
+    font-weight: 300;
+ font-size: 2.2vw;
+    line-height: 3vw;
+    color: rgba(29, 29, 27, 0.8);
+}
+
+
+.workCard img {
+    box-sizing: border-box;
+    /* height: 465px; */
+    height: 24vw;
+    width: 100%;
+    object-fit: cover;
+    border: 1px solid #1D1D1B;
+    margin-bottom: 40px;
+
+}
+
+.workCard .headingContainer {
+    display: flex;
+    gap: 1vw;
+    margin-bottom: 30px;
+}
+
+.headingContainer h2 {
+    font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+    font-size: 4.7vw;
+    line-height: 4.5vw;
+    text-transform: uppercase;
+    color: #1D1D1B;
+    margin-bottom: -0.2em;
+}
+
+.headingContainer .tag {
+    /* margin-top: 10px; */
+    font-size: 1.5vw;
+    display: inline;
+    background: #C03F13;
+    color: var(--bg-color);
+    text-transform: uppercase;
+    font-family: var(--font-primary);
+    height: fit-content;
+padding: 0.3vw;
+    /* line-height: 36px; */
+    border-radius: 2px;
+    padding-bottom: 0px;
+}
+
+
+@media (max-width: 575.98px) {
+    .br {
+    border-right: none;
+}
+
+ .pl {
+    padding-left: 0;
+}
+
+.pr {
+    padding-right: 0;
+    margin-bottom: 26px;
+}
+
+    .workSection{
+            display: flex;
+    flex-direction: column;
+    }
+
+    .workCard{
+        width: 100%;
+        
+    }
+
+    .workCard img{
+        height: 100%;
+        margin-bottom: 10px;
+    }
+    .workCard .headingContainer{
+        margin-bottom: 8px;
+    }
+    .headingContainer h2 {
+            font-size: 30px;
+        line-height: 27px;
+}
+
+.headingContainer .tag {
+   
+    font-size: 12px;
+    
+padding: 4px;
+    
+    padding-bottom: 1px;
+}
+    .workCard p{
+font-size: 12px;
+    line-height: 18px;
+    }
+ }
+
+/* Small devices (landscape phones, ≥576px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .pl {
+    padding-left: 15px;
+}
+
+.pr {
+    padding-right: 15px;
+}
+          .workCard img {
+    margin-bottom: 22px;
+}
+.workCard .headingContainer {
+margin-bottom: 14px;
+}
+  }
+
+/* Medium devices (tablets, ≥768px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .workCard img {
+    margin-bottom: 25px;
+}
+.workCard .headingContainer {
+margin-bottom: 16px;
+}
+  }
+
+/* Large devices (desktops, ≥992px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {  
+.workCard img {
+    margin-bottom: 35px;
+}
+.workCard .headingContainer {
+margin-bottom: 25px;
+}
+}
+/* Extra large devices (large desktops, ≥1200px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) { 
+ }
+/* 
+@media (min-width: 1400px) and (max-width: 1919.98px){
+  
+} */

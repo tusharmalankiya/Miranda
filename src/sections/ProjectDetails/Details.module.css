@@ -1,0 +1,120 @@
+.detailsContainer{
+    display: grid;
+    grid-template-columns: 50% 50%;
+
+}
+.detailsContainer aside{
+    padding-right: var(--y-margin);
+    border-right:1px solid var(--black);
+}
+
+.detailsContainer img{
+    width: 100%;
+    height: 100%;
+
+}
+
+.detailsContentContainer{
+    padding-left: var(--y-margin);
+    position: relative;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.8229vw;
+}
+
+.header h3{
+font-family: var(--font-primary);
+font-style: normal;
+font-weight: 600;
+font-size: 5.2083vw;
+/* line-height: 80px; */
+text-transform: uppercase;
+}
+
+.headerBtnsContainer {
+    display: flex;
+}
+
+.headerBtnsContainer div{
+    background: var(--black);
+    margin-left: 1.041vw;
+    padding: 8px 10px;
+    height: fit-content;
+
+}
+
+.headerBtnsContainer span{
+font-family: var(--font-primary);
+font-style: normal;
+font-weight: 600;
+font-size: 1.5625;
+/* line-height: 28px; */
+/* identical to box height */
+text-transform: uppercase;
+color:var(--bg-color);
+position: relative;
+top: 0.1em;
+
+}
+
+
+.client{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.1458vw 0;
+    border-top: 1px solid var(--black);
+    border-bottom: 1px solid var(--black);
+    margin-bottom: 1.8229vw;
+}
+
+.client div{
+
+    display: flex;
+    opacity: 0.8;
+}
+
+.client div h4, .client div span{
+
+font-family: var(--font-secondary);
+font-style: normal;
+font-weight: 500;
+font-size: 1.25vw;
+line-height: 1.875vw;
+}
+
+.client div span{
+    opacity: 0.8;
+    margin-left: 10px;
+}
+
+
+.launchBtn{
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    border: 1px solid var(--black);
+    display: flex;
+    gap: 1.7708vw;
+    padding: 1.354vw 1.5625vw;
+    align-items: center;
+}
+
+.launchBtn h4{
+font-family: var(--font-primary);
+font-style: normal;
+font-weight: 600;
+font-size: 3.125vw;
+line-height: 2.8645vw;
+text-transform: uppercase;
+    position: relative;
+    top: 0.1em;
+}
+
+.launchBtn img{
+width: 6.40625vw;
+height: 1.979vw
+}

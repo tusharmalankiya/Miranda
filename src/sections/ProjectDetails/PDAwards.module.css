@@ -1,0 +1,60 @@
+.awardsContainer{
+    border-top: 1px solid var(--black);
+    border-bottom: 1px solid var(--black);
+    padding: var(--y-margin) 0;
+    display: flex;
+    gap: 2.44791vw;
+}
+
+.awardsContainer aside img{
+box-sizing: border-box;
+width: 24.270vw;
+height: 33.85vw;
+padding: 2.6041vw;
+border: 1px solid #1D1D1B;
+}
+
+.awardCardsContainer{
+    display: grid;
+    grid-template-columns: auto auto;
+    width: 100%;
+    column-gap: 2.44791vw;
+    row-gap: 1.5625vw;
+}
+
+.CardContainer{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--black);
+    height: fit-content;
+}
+.CardContainer > div{
+    background: var(--black);
+    padding: 1.5625vw;
+
+}
+.CardContainer h2{
+
+font-family: var(--font-primary);
+font-style: normal;
+font-weight: 600;
+font-size: 4.9479vw;
+line-height: 4.53125vw;
+text-transform: uppercase;
+color: var(--bg-color);
+position: relative;
+    top: 0.1em;
+}
+.CardContainer span{
+font-family: var(--font-secondary);
+font-style: normal;
+font-weight: 300;
+font-size: 2.083vw;
+line-height: 2.65625vw;
+padding: 1.3020vw;
+border-bottom: 1px solid var(--black);
+}
+
+.CardContainer span:last-child{
+    border-bottom: none;
+}

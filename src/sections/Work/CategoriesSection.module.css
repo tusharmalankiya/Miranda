@@ -1,0 +1,20 @@
+.mainTitleContainer > div{
+    border-top: none;
+}
+
+.mainTitleContainer > div > div{
+    margin-top: 0;
+}
+.container{
+    
+    margin-bottom: calc(-1*var(--y-margin));
+}
+.container h3 {
+    position: relative;
+    top: 0.1em;
+    font-size: 6.25vw;
+}
+
+.container > div:first-child{
+    border-top: none;
+}
