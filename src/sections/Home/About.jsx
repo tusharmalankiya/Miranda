@@ -1,5 +1,4 @@
 import styles from "./About.module.css";
-// import "./About.css";
 import aboutLeft from "./../../assets/images/about-left.png"
 import aboutMiddle from "./../../assets/images/about-middle.png"
 import aboutRight from "./../../assets/images/about-right.png"

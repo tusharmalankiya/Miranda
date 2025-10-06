@@ -1,7 +1,7 @@
 import MainTitle from "../../components/ui/MainTitle";
 import styles from "./Experience.module.css";
 
-import ArrowOutward from "./../../assets/images/aboutPage/ArrowOutward.svg";
+import ArrowOutward from "./../../assets/images/aboutPage/arrowOutward.svg";
 
 import mainTitleImg2 from "./../../assets/images/aboutPage/mainTitle2.png";
 
