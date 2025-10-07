@@ -45,7 +45,7 @@
   top: -100%;
   left: 0;
   width: 100%;
-  height: 100vh;
+  height: 100dvh;
   background-color: var(--black);
   color: var(--bg-color);
   display: flex;
