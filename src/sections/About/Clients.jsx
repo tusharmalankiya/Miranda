@@ -1,11 +1,19 @@
-import MainTitle from "../../components/ui/MainTitle";
+// import MainTitle from "../../components/ui/MainTitle";
 import styles from "./Clients.module.css";
 
 const Clients = () => {
     return (<>
         <section className="container">
             <div className={styles.titleContainer}>
-                <MainTitle mainTitleName="Clients & Partners" titleSpan="(06)" />
+                <div className={`${styles.awardsMainTitle}`}>
+                            <div className={styles.mainTitleContainer}>
+                                <h2 className={styles.mainTitle}>
+                                    Clients & Partners
+                                </h2>
+                             <span className={`${styles.mainTitle} ${styles.num}`}>(06)</span>
+                            </div>
+                        </div>
+                {/* <MainTitle mainTitleName="Clients & Partners" titleSpan="(06)" /> */}
                 <div className={styles.cardsContainer}>
                     <div className={styles.cardContainer}>
                         <h3>1</h3>

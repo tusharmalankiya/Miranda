@@ -1,4 +1,4 @@
-.awardsContainer{
+.awardsContainer {
     border-top: 1px solid var(--black);
     border-bottom: 1px solid var(--black);
     padding: var(--y-margin) 0;
@@ -6,15 +6,15 @@
     gap: 2.44791vw;
 }
 
-.awardsContainer aside img{
-box-sizing: border-box;
-width: 24.270vw;
-height: 33.85vw;
-padding: 2.6041vw;
-border: 1px solid #1D1D1B;
+.awardsContainer aside img {
+    box-sizing: border-box;
+    width: 24.270vw;
+    height: 33.85vw;
+    padding: 2.6041vw;
+    border: 1px solid #1D1D1B;
 }
 
-.awardCardsContainer{
+.awardCardsContainer {
     display: grid;
     grid-template-columns: auto auto;
     width: 100%;
@@ -22,39 +22,78 @@ border: 1px solid #1D1D1B;
     row-gap: 1.5625vw;
 }
 
-.CardContainer{
+.CardContainer {
     display: flex;
     flex-direction: column;
     border: 1px solid var(--black);
     height: fit-content;
 }
-.CardContainer > div{
+
+.CardContainer>div {
     background: var(--black);
     padding: 1.5625vw;
 
 }
-.CardContainer h2{
 
-font-family: var(--font-primary);
-font-style: normal;
-font-weight: 600;
-font-size: 4.9479vw;
-line-height: 4.53125vw;
-text-transform: uppercase;
-color: var(--bg-color);
-position: relative;
+.CardContainer h2 {
+
+    font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+    font-size: 4.9479vw;
+    line-height: 4.53125vw;
+    text-transform: uppercase;
+    color: var(--bg-color);
+    position: relative;
     top: 0.1em;
 }
-.CardContainer span{
-font-family: var(--font-secondary);
-font-style: normal;
-font-weight: 300;
-font-size: 2.083vw;
-line-height: 2.65625vw;
-padding: 1.3020vw;
-border-bottom: 1px solid var(--black);
+
+.CardContainer span {
+    font-family: var(--font-secondary);
+    font-style: normal;
+    font-weight: 300;
+    font-size: 2.083vw;
+    line-height: 2.65625vw;
+    padding: 1.3020vw;
+    border-bottom: 1px solid var(--black);
 }
 
-.CardContainer span:last-child{
+.CardContainer span:last-child {
     border-bottom: none;
+}
+
+@media (max-width: 575.98px) {
+    .awardsContainer {
+        flex-direction: column;
+    }
+
+    .awardsContainer aside{
+        display: none;
+    }
+    .awardsContainer aside img {
+       display: none;
+    }
+    .awardCardsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.CardContainer>div {
+    background: var(--black);
+    padding: 14px;
+
+}
+.CardContainer h2 {
+    font-size: 32px;
+    line-height: 100%;
+    position: relative;
+    top: 0.1em;
+    /* padding: 14px; */
+}
+
+.CardContainer span {
+    padding: 14px;
+           font-size: 18px;
+        line-height: 100%;
+}
 }

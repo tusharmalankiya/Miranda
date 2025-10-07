@@ -1,5 +1,6 @@
 import MainTitle from "../../components/ui/MainTitle";
 import styles from "./Experience.module.css";
+import Paragraph from "./../../components/ui/Paragraph";
 
 import ArrowOutward from "./../../assets/images/aboutPage/arrowOutward.svg";
 
@@ -10,9 +11,11 @@ const Experience = () => {
         <section className="container">
             <div className={styles.experienceContainer}>
                 <aside>
-                    <h3 className={styles.banner}>
-                        work Experience
-                    </h3>
+                    <div className={styles.banner}>
+                        <h3 className={styles.banner}>
+                            work Experience
+                        </h3>
+                    </div>
                     <ExperienceCard
                         title="Looking for new opportunities!"
                         subtitle="Available from December 2021"
@@ -30,7 +33,15 @@ const Experience = () => {
                     />
                 </aside>
                 <div className={styles.publicationContainer}>
-                    <MainTitle mainTitleName="Publication" mainTitleImg={mainTitleImg2} />
+                    <div className={`${styles.awardsMainTitle} mainTitleContainer`}>
+                        <div className={styles.mainTitleContainer}>
+                            <h2 className={styles.mainTitle}>
+                                {`Publication`}
+                            </h2>
+                            <img src={mainTitleImg2} alt="mainTitleImg" />
+                        </div>
+                    </div>
+                    {/* <MainTitle mainTitleName="Publication" mainTitleImg={mainTitleImg2} /> */}
                     <Publication pubName="Independent of  the Year Nominee" pubTitle="Awwwards - 2021" />
                     <Publication pubName="Lovers Magazine Interview" pubTitle="Lovers Magazine - 2021 " />
                     <Publication pubName="Awwwards Academy Course" pubTitle="Awwwards - 2020" />
@@ -60,11 +71,12 @@ const Publication = ({ pubName, pubTitle }) => {
 
 const ExperienceCard = ({ title, subtitle, desc }) => {
     return (<>
-    <div className={styles.expCardContainer}>
-        <h4>{title}</h4>
-        <span>{subtitle}</span>
-        <p>{desc}</p>
-    </div>
+        <div className={styles.expCardContainer}>
+            <h4>{title}</h4>
+            <span>{subtitle}</span>
+            {/* <p>{desc}</p> */}
+            <Paragraph SecondPara={desc} />
+        </div>
     </>)
 }
 

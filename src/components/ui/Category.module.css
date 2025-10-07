@@ -85,3 +85,22 @@
   opacity: 0;
   padding: 0;
 }
+
+@media (max-width: 575.98px) {
+  .categoryContainer{
+    padding: 20px 0;
+  }
+.categoryContainer h3{
+  font-size: 42px;
+}
+
+.categoryContainer p{
+  font-size: 12px;
+}
+
+.categoryContainer img{
+  width: 36px;
+  margin-left: 12px;
+}
+
+}

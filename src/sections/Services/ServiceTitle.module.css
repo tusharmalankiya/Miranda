@@ -33,3 +33,39 @@
     top: 0.1em;
 
 }
+
+.awardsMainTitle{
+    border-top: 1px solid var(--black);
+    border-bottom: 1px solid var(--black);
+}
+.mainTitleContainer{
+    display: flex;
+    height: 10.5vw;
+    overflow: hidden;
+    justify-content: space-between;
+    /* padding: 30px 0; */
+    margin: var(--y-margin) 0;
+}
+
+.mainTitle{
+font-family: var(--font-primary);
+font-style: normal;
+font-weight: 600;
+font-size: 13.3vw;
+    line-height: 12.7vw;
+text-transform: uppercase;
+color: var(--black);
+text-align: center;
+}
+
+
+@media (max-width: 575.98px){
+
+.titleContainer>div h2 {
+        font-size: 42px;
+    }
+    
+.subTitleContainer .content span {
+    font-size: 20px;
+}
+}

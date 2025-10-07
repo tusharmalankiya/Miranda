@@ -115,7 +115,7 @@
         content: "";
         height: 100%;
         width: 80%;
-        margin: auto;
+        /* margin: auto; */
         margin-top: 20px;
         border-bottom:1px solid var(--black);
     }

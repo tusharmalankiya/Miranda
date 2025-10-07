@@ -1,44 +1,45 @@
-.detailsContainer{
+.detailsContainer {
     display: grid;
     grid-template-columns: 50% 50%;
 
 }
-.detailsContainer aside{
+
+.detailsContainer aside {
     padding-right: var(--y-margin);
-    border-right:1px solid var(--black);
+    border-right: 1px solid var(--black);
 }
 
-.detailsContainer img{
+.detailsContainer img {
     width: 100%;
     height: 100%;
 
 }
 
-.detailsContentContainer{
+.detailsContentContainer {
     padding-left: var(--y-margin);
     position: relative;
 }
 
-.header{
+.header {
     display: flex;
     justify-content: space-between;
     margin-bottom: 1.8229vw;
 }
 
-.header h3{
-font-family: var(--font-primary);
-font-style: normal;
-font-weight: 600;
-font-size: 5.2083vw;
-/* line-height: 80px; */
-text-transform: uppercase;
+.header h3 {
+    font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+    font-size: 5.2083vw;
+    /* line-height: 80px; */
+    text-transform: uppercase;
 }
 
 .headerBtnsContainer {
     display: flex;
 }
 
-.headerBtnsContainer div{
+.headerBtnsContainer div {
     background: var(--black);
     margin-left: 1.041vw;
     padding: 8px 10px;
@@ -46,22 +47,22 @@ text-transform: uppercase;
 
 }
 
-.headerBtnsContainer span{
-font-family: var(--font-primary);
-font-style: normal;
-font-weight: 600;
-font-size: 1.5625;
-/* line-height: 28px; */
-/* identical to box height */
-text-transform: uppercase;
-color:var(--bg-color);
-position: relative;
-top: 0.1em;
+.headerBtnsContainer span {
+    font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+    /* font-size: 1.5625vw; */
+    /* line-height: 28px; */
+    /* identical to box height */
+    text-transform: uppercase;
+    color: var(--bg-color);
+    position: relative;
+    top: 0.1em;
 
 }
 
 
-.client{
+.client {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -71,28 +72,29 @@ top: 0.1em;
     margin-bottom: 1.8229vw;
 }
 
-.client div{
+.client div {
 
     display: flex;
     opacity: 0.8;
 }
 
-.client div h4, .client div span{
+.client div h4,
+.client div span {
 
-font-family: var(--font-secondary);
-font-style: normal;
-font-weight: 500;
-font-size: 1.25vw;
-line-height: 1.875vw;
+    font-family: var(--font-secondary);
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.25vw;
+    line-height: 1.875vw;
 }
 
-.client div span{
+.client div span {
     opacity: 0.8;
     margin-left: 10px;
 }
 
 
-.launchBtn{
+.launchBtn {
     position: absolute;
     bottom: 0px;
     right: 0px;
@@ -103,18 +105,94 @@ line-height: 1.875vw;
     align-items: center;
 }
 
-.launchBtn h4{
-font-family: var(--font-primary);
-font-style: normal;
-font-weight: 600;
-font-size: 3.125vw;
-line-height: 2.8645vw;
-text-transform: uppercase;
+.launchBtn h4 {
+    font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+    font-size: 3.125vw;
+    line-height: 2.8645vw;
+    text-transform: uppercase;
     position: relative;
     top: 0.1em;
 }
 
-.launchBtn img{
-width: 6.40625vw;
-height: 1.979vw
+.launchBtn img {
+    width: 6.40625vw;
+    height: 1.979vw
+}
+
+@media (max-width: 575.98px) {
+    .detailsContainer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .detailsContainer aside {
+        padding-right: 0;
+        border-right: none;
+        margin-bottom: 20px;
+    }
+
+    .detailsContainer aside img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .detailsContentContainer {
+        padding-left: 0;
+        position: relative;
+    }
+
+    .header {
+        margin-bottom: 10px;
+    }
+
+    .header h3 {
+        font-size: 56px;
+    }
+
+    .headerBtnsContainer div {
+        margin-left: 10px;
+        padding: 8px;
+        height: fit-content;
+
+    }
+
+    .headerBtnsContainer span {
+        font-size: 20px;
+        top: 0.1em;
+    }
+
+    .client {
+        padding: 14px 10px;
+    }
+
+    .client div h4,
+    .client div span {
+        font-size: 16px;
+        line-height: 100%;
+    }
+
+    .launchBtn {
+        margin-top: 20px;
+        position: static;
+        width: fit-content;
+        float: right;
+        right: 0;
+        gap: 12px;
+        padding: 12px;
+        margin-bottom: 20px;
+    }
+
+    .launchBtn h4 {
+        font-size: 26px;
+        line-height: 100%;
+    }
+
+    .launchBtn img {
+        width: 48px;
+        height: 18px;
+    }
+
 }

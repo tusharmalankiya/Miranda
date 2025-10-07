@@ -2,7 +2,7 @@ import styles from "./MainTitle.module.css";
 
 const MainTitle = ({ mainTitleName, mainTitleImg, titleSpan }) => {
     return (<>
-        <div className={styles.awardsMainTitle}>
+        <div className={`${styles.awardsMainTitle}`}>
             <div className={styles.mainTitleContainer}>
                 <h2 className={styles.mainTitle}>
                     {mainTitleName}
@@ -10,7 +10,7 @@ const MainTitle = ({ mainTitleName, mainTitleImg, titleSpan }) => {
                 {mainTitleImg && <img src={mainTitleImg} alt="mainTitleImg" />}
                 {titleSpan && <span className={`${styles.mainTitle} ${styles.num}`}>{titleSpan}</span>}
             </div>
-        </div>
+        </div> 
     </>)
 }
 

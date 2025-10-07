@@ -165,7 +165,8 @@ justify-content: space-between;
 
 @media (max-width: 575.98px){
     .awards{
-        padding-top: 10px;
+        padding-top: 20px;
+        padding-bottom: 20px;
     }
 
     .topAwardsRow > div > img{
@@ -184,7 +185,10 @@ justify-content: space-between;
     }
 
     .topAwardsRow img{
-    height: 100%;
+           height: 300px;
+        object-fit: cover;
+        object-position: left;
+        margin-bottom: 14px;
 }
 
 .topAwardsRow h2{
@@ -199,6 +203,11 @@ justify-content: space-between;
     flex-direction: column;
 }
 
+.leftAwardsBlock{
+        border-bottom: 1px solid var(--black);
+    padding-bottom: 10px;
+}
+
 .leftAwardsBlock .firstRow{
     overflow: auto;
     height: 100%;
@@ -211,7 +220,7 @@ justify-content: space-between;
     font-size: 136px;
     line-height: 100%;
     position: static;
-    margin-bottom: -8%;
+    margin-bottom: -6%;
 }
 .leftAwardsBlock .firstRow img{
     display: none;
@@ -254,6 +263,10 @@ justify-content: space-between;
     justify-content: center;
     align-items: center;  
     gap: 12px;
+}
+
+.rightAwardsBlock p{
+    margin-top: -20px!important;
 }
 
 .mainTitle{

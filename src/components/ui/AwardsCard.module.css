@@ -50,3 +50,24 @@
     opacity: 0.8;
 
 }
+
+@media (max-width: 575.98px) {
+    .cardContainer{
+        border: none;
+    }
+
+    .cardContainer .cardImage{
+        height: 200px;
+    }
+
+    .cardContainer span{
+        font-size: 12px;
+    }
+
+    .cardContainer h3{
+        font-size: 28px;
+    }
+    .cardContainer p{
+        font-size: 14px;
+    }
+ }

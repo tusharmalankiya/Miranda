@@ -119,3 +119,62 @@ top:0.1em;
   font-family: var(--font-secondary);
   opacity: 0.8;
 }
+
+@media (max-width: 575.98px){
+  .servicesContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  aside > img{
+    height: 250px;
+    object-fit: cover;
+  }
+
+  .servicesContainer aside{
+    padding: 0;
+    display: flex;
+    margin-left: 0;
+    gap: 10px;
+  }
+  .title h3{
+font-size: 52px;
+  }
+  .title img{
+    width: 20px;
+    height: 20px;
+  }
+
+  .services{
+    border-top: 1px solid var(--black);
+    border-left:none;
+    padding-left: 0;
+    padding-top: 20px;
+}
+.cardContainer {
+  padding: 10px;
+}
+.cardHeadingContainer .num {
+
+  font-size: 14px;
+
+}
+.cardHeading h2 {
+  font-size: 26px;
+  line-height: 130%;
+  position: relative;
+  top: -0.1em;
+}
+.cardHeading img {
+  width: 35px;
+  height: 35px;
+}
+.cardContent p {
+  
+  font-size: 20px;
+  line-height: 130%;
+  letter-spacing: -0.02em;
+  
+}
+}

@@ -1,11 +1,18 @@
 import styles from "./ServiceTitle.module.css";
-import MainTitle from "./../../components/ui/MainTitle";
+// import MainTitle from "./../../components/ui/MainTitle";
 
 const ServiceTitle = () => {
     return (<>
         <section className="container">
             <div className={styles.titleContainer}>
-                <MainTitle mainTitleName="Services Made For Growth" />
+                {/* <MainTitle mainTitleName="Services Made For Growth" /> */}
+                <div className={`${styles.awardsMainTitle}`}>
+                            <div className={styles.mainTitleContainer}>
+                                <h2 className={styles.mainTitle}>
+                                    Services Made For Growth
+                                </h2>
+                                </div>
+                        </div>
             </div>
             <div className={styles.subTitleContainer}>
                 <div className={styles.content}>

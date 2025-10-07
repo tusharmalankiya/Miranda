@@ -23,3 +23,13 @@
 .categoriesContainer > div:first-child{
     border-top: none;
 }
+
+@media (max-width: 575.98px) {
+    .awardCardsContainer{
+        grid-template-columns: 1fr;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    
+ }

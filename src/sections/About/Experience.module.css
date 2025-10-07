@@ -10,14 +10,17 @@ border-right: 1px solid var(--black);
 padding-right:var(--x-margin);
 }
 
-.experienceContainer aside h3{
+.experienceContainer aside .banner{
+    background: var(--black);
+}
+
+.banner h3{
     font-family: var(--font-primary);
     font-style: normal;
     font-weight: 600;
     font-size: 4.9479vw;
     line-height: 4.53125vw;
     text-transform: uppercase;
-    background: var(--black);
     color: var(--bg-color);
     text-align: center;
     padding: 1.354vw;
@@ -109,8 +112,129 @@ opacity: 0.8;
 font-family: var(--font-secondary);
 font-style: normal;
 font-weight: 300;
-font-size: 1.875vw;
+/* font-size: 1.875vw; */
 /* line-height: 46px; */
 letter-spacing: -0.04em;
 opacity: 0.8;
 }
+
+
+
+.awardsMainTitle{
+    border-top: 1px solid var(--black);
+    border-bottom: 1px solid var(--black);
+}
+.mainTitleContainer{
+    display: flex;
+    height: 10.5vw;
+    overflow: hidden;
+    justify-content: space-between;
+    /* padding: 30px 0; */
+    margin: var(--y-margin) 0;
+}
+
+.mainTitle{
+font-family: var(--font-primary);
+font-style: normal;
+font-weight: 600;
+font-size: 13.3vw;
+    line-height: 12.7vw;
+text-transform: uppercase;
+color: var(--black);
+text-align: center;
+}
+
+.mainTitleContainer img{
+height: 10.5vw;
+width: auto;
+}
+
+.mainTitleContainer .num{
+font-family: var(--font-primary-lc);
+font-style: normal;
+font-weight: 500;
+    font-size: 11.5vw;
+    line-height: 12vw;
+}
+
+@media (max-width: 575.98px) {
+    .experienceContainer{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .experienceContainer aside{
+        border: none;
+    }
+
+    .banner h3{
+        font-size: 52px;
+        line-height: 100%;
+        /* position: relative;
+        top: 0.2em; */
+    }
+
+    .banner{
+        margin-bottom: 10px;
+        margin-top: 20px;
+        overflow: hidden;
+    }
+
+    .expCardContainer h4{
+        font-size: 32px;
+
+    }
+
+    .expCardContainer span{
+        font-size: 18px;
+    }
+
+    .publicationContainer{
+    padding-left: 0 ;
+    padding-top: 20px;
+}
+
+.mainTitleContainer{
+    height: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+
+}
+
+.mainTitle{
+        font-size: 98px;
+        line-height: 100%;
+        text-align: center;
+}
+
+.mainTitleContainer img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+ 
+.publicationContainer .publication{
+    padding: 10px 5px;
+    height: 100%;
+}
+
+.publication p{
+    font-size: 24px;
+}
+
+.publication .pubGoTo span{
+    font-size:16px;
+}
+
+.pubGoTo img
+ {
+    width: 14px;
+    height: 14px;
+}
+
+.publication:last-child{
+    border-bottom:none;
+}
+
+ }
