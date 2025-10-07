@@ -11,15 +11,22 @@
 .initial {
     background: var(--black);
     color: var(--bg-color);
-    font-size: 150px;
-    padding: 7px;
+    font-size: 90px;
+    padding: 10px;
     margin-right: 20px;
     padding-bottom: 0px;
     font-family: var(--font-primary);
     font-weight: 600;
     display: inline;
     height: 0.858em;
+    height: fit-content;
 }
+
+.initial span{
+    position: relative;
+    top:0.1em;
+}
+
 
 
 .container p {
@@ -44,8 +51,15 @@
 
     .initial {
         margin-right: 4px;
-       font-size: 70px;
-        padding-top: 2px;
+        padding:10px;
+        /* padding-top: 2px; */
+        height: fit-content;
+        font-size:50px;
+    }
+    
+    .initial span{
+        position: relative;
+        top: 0.1em;
     }
 
 }
@@ -77,7 +91,7 @@
 
     .initial {
         margin-right: 10px;
-        font-size: 80px;
+        font-size: 55px;
         padding-top: 5px;
     }
 
