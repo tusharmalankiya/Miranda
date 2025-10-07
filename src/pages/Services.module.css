@@ -2,3 +2,11 @@
     border-bottom: 1px solid var(--black);
     padding-bottom: var(--y-margin);
 }
+
+@media (max-width:575.98px){
+    .awardsSectionContainer section > div{
+        border-top: none;
+        padding-top: 0;
+
+    }
+}
