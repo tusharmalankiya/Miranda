@@ -9,10 +9,15 @@
     letter-spacing: -0.02em;
     width: 100%;
     display: flex;
+    justify-content: space-between;
     gap: 0.5vw;
     overflow: hidden;
     height: 15vw;
     margin-bottom: 1.5vw;
+}
+
+.topAwardsRow > div{
+    display: flex;
 }
 
 .topAwardsRow h2{
@@ -162,4 +167,97 @@ justify-content: space-between;
     .awards{
         padding-top: 10px;
     }
+
+    .topAwardsRow > div > img{
+        display: none;
+    }
+
+    .topAwardsRow > div{
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .topAwardsRow{
+        flex-direction: column-reverse;
+        /* overflow: ; */
+        height: 100%;
+    }
+
+    .topAwardsRow img{
+    height: 100%;
+}
+
+.topAwardsRow h2{
+    line-height: 100%;
+    position: static;
+    font-size: 136px;
+    margin-bottom: -6%;
+}
+
+.bottomAwardsRow {
+    display: flex;
+    flex-direction: column;
+}
+
+.leftAwardsBlock .firstRow{
+    overflow: auto;
+    height: 100%;
+    display: block;
+    overflow: hidden;
+    text-align: center;
+    
+}
+.leftAwardsBlock .firstRow h2{
+    font-size: 136px;
+    line-height: 100%;
+    position: static;
+    margin-bottom: -8%;
+}
+.leftAwardsBlock .firstRow img{
+    display: none;
+}
+
+.leftAwardsBlock .secondRow{
+    display: block;
+}
+
+.Awardcard{
+    width: 350px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: var(--font-secondary);
+    /* border: 1px solid black; */
+    font-size: 20px;
+    margin: 10px auto;
+    gap: 8px;
+}
+
+.Awardcard .num{
+    font-size: 120px;
+}
+
+.Awardcard .phrase{
+    font-size: 26px;
+}
+
+.Awardcard .title{
+    font-size: 72px;
+}
+
+.rightAwardsBlock {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+    gap: 12px;
+}
+
+.mainTitle{
+    font-size: 92px;
+    text-align: center;
+}
 }

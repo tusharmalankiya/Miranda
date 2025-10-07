@@ -17,14 +17,14 @@
     padding-right: 20px;
 }
 
-.workCard p {
+/* .workCard p {
     font-family: var(--font-secondary);
     font-style: normal;
     font-weight: 300;
  font-size: 2.2vw;
     line-height: 3vw;
     color: rgba(29, 29, 27, 0.8);
-}
+} */
 
 
 .workCard img {
@@ -95,8 +95,12 @@ padding: 0.3vw;
         
     }
 
+    .workCard > div{
+        gap: 0;
+    }
+
     .workCard img{
-        height: 100%;
+        height: 200px;
         margin-bottom: 10px;
     }
     .workCard .headingContainer{
@@ -115,10 +119,10 @@ padding: 4px;
     
     padding-bottom: 1px;
 }
-    .workCard p{
+    /* .workCard p{
 font-size: 12px;
     line-height: 18px;
-    }
+    } */
  }
 
 /* Small devices (landscape phones, ≥576px) */

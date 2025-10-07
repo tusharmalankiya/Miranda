@@ -66,4 +66,15 @@
   .sectionContainer{
     padding: 5px 0;
   }
+
+  .marqueeInner{
+    gap: 12px;
+  }
+
+  .type1AD, .type2AD{
+  font-size: 22px;
+  line-height: 40px;
+  /* padding: 0.5vw 2vw; */
+
+}
  }

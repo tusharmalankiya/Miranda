@@ -12,3 +12,9 @@
     text-transform: uppercase;
     color: #1D1D1B;
 }
+
+ @media (max-width: 575.98px) {
+  .footer .item{
+    font-size: 16px;
+  }
+ }

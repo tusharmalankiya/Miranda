@@ -2,15 +2,18 @@ import firstImg from "./../../assets/images/1.png";
 import secondImg from "./../../assets/images/2.png";
 import thirdImg from "./../../assets/images/3.png";
 import styles from "./AwardsSection.module.css";
+import Paragraph from "./../../components/ui/Paragraph";
 
 const AwardsSection = () => {
     return (<>
         <section className="container">
             <div className={styles.awards}>
                 <div className={styles.topAwardsRow}>
-                    <h2>The</h2>
-                    <img src={firstImg} alt="firstImg" />
-                    <h2>Pixel</h2>
+                    <div>
+                        <h2>The</h2>
+                        <img src={firstImg} alt="firstImg" />
+                        <h2>Pixel</h2>
+                    </div>
                     <img src={secondImg} alt="secondImg" />
                 </div>
                 <div className={styles.bottomAwardsRow}>
@@ -46,7 +49,8 @@ const AwardsSection = () => {
                             <span className={styles.phrase}>acclaimed</span>
                             <span className={styles.title}>mentions</span>
                         </div>
-                        <p>Over the past 5+ years, I've teamed up with high-profile clients and partners.</p>
+                        <Paragraph SecondPara={`Over the past 5+ years, I've teamed up with high-profile clients and partners.`} />
+                        {/* <p>Over the past 5+ years, I've teamed up with high-profile clients and partners.</p> */}
                     </div>
                 </div>
             </div>

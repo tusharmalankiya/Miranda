@@ -35,10 +35,11 @@
 
 /* Extra small devices (portrait phones, <576px) */
 @media (max-width: 575.98px) {
-  h2 {
+  .titleContainer h2 {
     /* font-size: 54px; */
     width: 100%;
     padding-top: 4px;
+    
   }
 
   .titleContainer {
