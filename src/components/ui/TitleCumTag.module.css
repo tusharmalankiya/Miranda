@@ -35,10 +35,13 @@
 
 /* Extra small devices (portrait phones, <576px) */
 @media (max-width: 575.98px) {
+  .titleContainer{
+    gap: 5px!important;
+  }
   .titleContainer h2 {
     /* font-size: 54px; */
     width: 100%;
-    padding-top: 4px;
+    /* padding-top: 0px; */
     
   }
 
@@ -65,7 +68,7 @@
 
 /* Small devices (landscape phones, ≥576px) */
 @media (min-width: 576px) and (max-width: 767.98px) {
-  h2 {
+  .titleContainer h2 {
     font-size: 24px;
     width: 100%;
     padding-top: 6px;

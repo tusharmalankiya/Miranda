@@ -26,7 +26,7 @@ const ReviewsSection = () => {
                         <img src={profileImage2} alt="" className={styles.profileImg} />
                         <div className={styles.profileDetails}>
                             <div className={styles.username}>Bruno Arizio</div>
-                            <div className={styles.userDesignation}>Creative Director at <span>Studio BA</span></div>
+                            <div className={styles.userDesignation}>Creative Director at <span>Studio BA</span></div>
                         </div>
                     </div>
                 </div>
@@ -38,7 +38,7 @@ const ReviewsSection = () => {
                         <img src={profileImage3} alt="" className={styles.profileImg} />
                         <div className={styles.profileDetails}>
                             <div className={styles.username}>SOfia PaPadopoulou</div>
-                            <div className={styles.userDesignation}>Designer & Art Director</div>
+                            <div className={styles.userDesignation}>Designer & Art Director</div>
                         </div>
                     </div>
                 </div>

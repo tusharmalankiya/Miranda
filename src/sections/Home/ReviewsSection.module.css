@@ -90,6 +90,8 @@
         /* padding: 20px; */
         margin: auto;
         padding: 0;
+        padding-bottom: 30px;
+        padding-top: 30px;
     }
 
     .reviewSeparator{
@@ -97,6 +99,7 @@
         /* border: 2px solid var(--black); */
         width: 70%;
         margin: 20px auto;
+        margin: 0;
         /* border-style: dashed; */
         outline: none;
         opacity: 0.4;
@@ -108,21 +111,25 @@
 }
     .reviewCard {
         padding: 16px;
-        margin: 10px 0;
-        border-radius: 4px;
+        /* margin: 10px 0; */
+        border-radius: 0;
+        border-bottom: 1px solid #1d1d1b54;
     }
-    .reviewCard::after{
+
+    .reviewCard:last-child{
+        border-bottom: none;
+    }
+    /* .reviewCard::after{
         content: "";
         height: 100%;
         width: 80%;
-        /* margin: auto; */
         margin-top: 20px;
         border-bottom:1px solid var(--black);
     }
 
     .reviewCard:last-child::after{
         display: none;
-    }
+    } */
 
     .reviewCard p {
         margin-bottom: 14px;

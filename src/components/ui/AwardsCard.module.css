@@ -58,6 +58,12 @@
 
     .cardContainer .cardImage{
         height: 200px;
+        width: 100%;
+    }
+
+    .cardContainer{
+        padding: 0;
+        margin-bottom: 30px;
     }
 
     .cardContainer span{

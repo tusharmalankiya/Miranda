@@ -27,6 +27,7 @@ const ServicesSection = () => {
                     <ServiceCard num={`01`}
                         heading={`UI/UX Design`}
                         content={`Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nulla dui, aliquam in faucibus vitae, pretium sed odio. Pellentesque id nisl hendrerit, aliquam dui vitae, mattis felis.`}
+                        status={true}
                     />
                     <ServiceCard
                         num={`02`}
@@ -52,8 +53,8 @@ const ServicesSection = () => {
 export default ServicesSection;
 
 
-const ServiceCard = ({ num, heading, content }) => {
-    const [isOpen, setIsOpen] = useState(true);
+const ServiceCard = ({ num, heading, content, status=false }) => {
+    const [isOpen, setIsOpen] = useState(status);
     const [height, setHeight] = useState(0);
     const contentRef = useRef(null);
 

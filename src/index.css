@@ -109,7 +109,7 @@ button:focus-visible {
  @media (max-width: 575.98px) {
   :root{
     --x-margin: 10px;
-    --y-margin: 20px;
+    --y-margin: 30px;
   }
   .container{
     margin:  var(--y-margin) var(--x-margin);

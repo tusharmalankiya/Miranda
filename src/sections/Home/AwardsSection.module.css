@@ -3,7 +3,7 @@
     padding-top: var(--y-margin);
 }
 
-.topAwardsRow{
+.topAwardsRow {
     font-family: var(--font-primary);
     text-transform: uppercase;
     letter-spacing: -0.02em;
@@ -16,18 +16,18 @@
     margin-bottom: 1.5vw;
 }
 
-.topAwardsRow > div{
+.topAwardsRow>div {
     display: flex;
 }
 
-.topAwardsRow h2{
+.topAwardsRow h2 {
     font-size: 21vw;
     line-height: 20vw;
-        position: relative;
+    position: relative;
     top: -0.05em;
 }
 
-.topAwardsRow img{
+.topAwardsRow img {
     height: 15vw;
 }
 
@@ -39,35 +39,34 @@
     gap: 1%;
 }
 
-.leftAwardsBlock{
+.leftAwardsBlock {
     overflow: hidden;
     /* width: 100%; */
 }
 
-.leftAwardsBlock .firstRow{
+.leftAwardsBlock .firstRow {
     overflow: auto;
- display: flex;
+    display: flex;
     font-family: var(--font-primary);
     text-transform: uppercase;
     gap: 0.5vw;
     height: 15vw;
     overflow: hidden;
-       
 }
 
-.leftAwardsBlock .firstRow h2{
-    font-size: 21vw;
+.leftAwardsBlock .firstRow h2 {
+    font-size: 20vw;
     line-height: 20vw;
     letter-spacing: -0.02em;
-        position: relative;
+    position: relative;
     top: -0.05em;
 }
 
-.leftAwardsBlock .firstRow img{
+.leftAwardsBlock .firstRow img {
     height: 15vw;
 }
 
-.leftAwardsBlock .secondRow{
+.leftAwardsBlock .secondRow {
     display: flex;
     margin-top: 1.5vw;
     gap: 0.5vw;
@@ -75,7 +74,7 @@
     /* border: 1px solid blue; */
 }
 
-.Awardcard{
+.Awardcard {
     width: 24vw;
     height: 24vw;
     display: flex;
@@ -87,25 +86,25 @@
     font-size: 20px;
 }
 
-.AwardcardType1{
+.AwardcardType1 {
     color: var(--bg-color);
     background: #1D1D1B;
 }
 
-.AwardcardType2{
+.AwardcardType2 {
     /* box-sizing: border-box; */
     border: 1px solid #1D1D1B;
     color: var(--black);
 }
 
-.Awardcard .num{
+.Awardcard .num {
     text-transform: uppercase;
     font-weight: 300;
     font-size: 8vw;
     /* line-height: 180px; */
 }
 
-.Awardcard .phrase{
+.Awardcard .phrase {
     font-weight: 300;
     font-size: 2vw;
     /* line-height: 40px; */
@@ -113,7 +112,7 @@
     margin-bottom: 1vw;
 }
 
-.Awardcard .title{
+.Awardcard .title {
     font-family: var(--font-primary);
     text-transform: uppercase;
     font-style: normal;
@@ -123,154 +122,159 @@
     /* line-height: 91px; */
 }
 
-.rightAwardsBlock{
-display: flex;
-flex-direction: column;
-justify-content: space-between;
+.rightAwardsBlock {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     align-items: flex-end;
 }
 
-.mainTitle{ 
-        font-family: var(--font-primary);
-        font-style: normal;
-        font-weight: 600;
-        font-size: 8vw;
-        text-transform: uppercase;
-        color: #1D1D1B;
-        margin-bottom: -6%;
+.mainTitle {
+    font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+    font-size: 8vw;
+    text-transform: uppercase;
+    color: #1D1D1B;
+    margin-bottom: -6%;
 }
 
-.rightAwardsBlock p{
+.rightAwardsBlock p {
     font-family: var(--font-secondary);
-        font-style: normal;
-        font-weight: 300;
-        font-size: 2.2vw;
-        letter-spacing: -0.04em;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 2.2vw;
+    letter-spacing: -0.04em;
 
-        color: rgba(29, 29, 27, 0.8);
+    color: rgba(29, 29, 27, 0.8);
 }
 
 @media (min-width: 768px) and (max-width: 991.98px) {
-    .awards{
+    .awards {
         padding-top: 15px;
     }
-  }
+}
 
 
-@media (min-width: 576px) and (max-width: 767.98px) { 
-    .awards{
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .awards {
         padding-top: 15px;
     }
- }
+}
 
-@media (max-width: 575.98px){
-    .awards{
-        padding-top: 20px;
-        padding-bottom: 20px;
+@media (max-width: 575.98px) {
+    .awards {
+       padding-top: 30px;
+        padding-bottom: 30px;
     }
 
-    .topAwardsRow > div > img{
+    .topAwardsRow>div>img {
         display: none;
     }
 
-    .topAwardsRow > div{
+    .topAwardsRow>div {
         justify-content: center;
         gap: 20px;
     }
 
-    .topAwardsRow{
+    .topAwardsRow {
         flex-direction: column-reverse;
         /* overflow: ; */
         height: 100%;
     }
 
-    .topAwardsRow img{
-           height: 300px;
+    .topAwardsRow img {
+        height: 300px;
         object-fit: cover;
         object-position: left;
         margin-bottom: 14px;
-}
+    }
 
-.topAwardsRow h2{
-    line-height: 100%;
-    position: static;
-    font-size: 136px;
-    margin-bottom: -6%;
-}
+    .topAwardsRow h2 {
+        line-height: 100%;
+        position: static;
+        font-size: 136px;
+        margin-bottom: -6%;
+    }
 
-.bottomAwardsRow {
-    display: flex;
-    flex-direction: column;
-}
+    .bottomAwardsRow {
+        display: flex;
+        flex-direction: column;
+    }
 
-.leftAwardsBlock{
+    .leftAwardsBlock {
         border-bottom: 1px solid var(--black);
-    padding-bottom: 10px;
-}
+        padding-bottom: 20px;
+    }
 
-.leftAwardsBlock .firstRow{
-    overflow: auto;
-    height: 100%;
-    display: block;
-    overflow: hidden;
-    text-align: center;
-    
-}
-.leftAwardsBlock .firstRow h2{
-    font-size: 136px;
-    line-height: 100%;
-    position: static;
-    margin-bottom: -6%;
-}
-.leftAwardsBlock .firstRow img{
-    display: none;
-}
+    .leftAwardsBlock .firstRow {
+        overflow: auto;
+        height: 100%;
+        display: block;
+        overflow: hidden;
+        text-align: center;
 
-.leftAwardsBlock .secondRow{
-    display: block;
-}
+    }
 
-.Awardcard{
-    width: 350px;
-    height: 350px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    font-family: var(--font-secondary);
-    /* border: 1px solid black; */
-    font-size: 20px;
-    margin: 10px auto;
-    gap: 8px;
-}
+    .leftAwardsBlock .firstRow h2 {
+        font-size: 136px;
+        line-height: 100%;
+        position: static;
+        margin-bottom: -6%;
+    }
 
-.Awardcard .num{
-    font-size: 120px;
-}
+    .leftAwardsBlock .firstRow img {
+        display: none;
+    }
 
-.Awardcard .phrase{
-    font-size: 26px;
-}
+    .leftAwardsBlock .secondRow {
+        display: block;
+    }
 
-.Awardcard .title{
-    font-size: 72px;
-}
+    .Awardcard {
+        /* width: 350px;
+        height: 350px; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-family: var(--font-secondary);
+        /* border: 1px solid black; */
+        font-size: 20px;
+        margin: 10px auto;
+        gap: 8px;
+        width: 100%;
+        height: 100%;
+        padding: 20px;
+    }
 
-.rightAwardsBlock {
-    margin-top: 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;  
-    gap: 12px;
-}
+    .Awardcard .num {
+        font-size: 120px;
+    }
 
-.rightAwardsBlock p{
-    margin-top: -20px!important;
-}
+    .Awardcard .phrase {
+        font-size: 26px;
+    }
 
-.mainTitle{
-    font-size: 92px;
-    text-align: center;
-}
+    .Awardcard .title {
+        font-size: 72px;
+    }
+
+    .rightAwardsBlock {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .rightAwardsBlock p {
+        margin-top: -20px !important;
+    }
+
+    .mainTitle {
+        font-size: 92px;
+        text-align: center;
+    }
 }

@@ -6,7 +6,6 @@
     margin-top: 0;
 }
 .container{
-    
     margin-bottom: calc(-1*var(--y-margin));
 }
 .container h3 {
@@ -17,4 +16,10 @@
 
 .container > div:first-child{
     border-top: none;
+}
+
+@media (max-width: 575.98px){
+    .container{
+        margin-bottom: -20px;
+    }
 }
