@@ -2,10 +2,20 @@
 import styles from "./Category.module.css";
 // import openedIcon from "./../../assets/images/aboutPage/openedIcon.png";
 import closedIcon from "./../../assets/images/aboutPage/closedIcon.png";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const Category = ({ categoryTitle, categorySubTitle, Component, status}) => {
     const [isOpen, setIsOpen] = useState(status);
+    const [height, setHeight] = useState(0);
+        const contentRef = useRef(null);
+
+      useEffect(() => {
+            if (isOpen) {
+                setHeight(contentRef.current.scrollHeight);
+            } else {
+                setHeight(0);
+            }
+        }, [isOpen]);
 
     const toggleCategory = () => {
         setIsOpen((prev) => !prev);
@@ -25,11 +35,16 @@ const Category = ({ categoryTitle, categorySubTitle, Component, status}) => {
                 />
             </div>
             <div
+                ref={contentRef}
                 className={`${styles.contentWrapper} ${isOpen ? styles.show : styles.hide
                     }`}
+                style={{
+                    maxHeight: `${height}px`,
+                    opacity: isOpen ? 1 : 0,
+                }}
             >
                 {Component && <Component />}
-            </div>
+            </div> 
         </div>
     </>)
 }

@@ -104,7 +104,7 @@
     flex-direction: column;
     gap: 26px;
     margin-bottom: 30px;
-    margin-top: 20px;
+    /* margin-top: 20px; */
   }
  
   .about img{

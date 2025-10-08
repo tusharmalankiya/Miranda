@@ -75,9 +75,8 @@
 }
 
 .show {
-  max-height: 2000px; /* adjust if content is large */
+  max-height: 2000px;
   opacity: 1;
-  /* padding: 1vw 0; */
 }
 
 .hide {
