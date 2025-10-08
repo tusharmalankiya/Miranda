@@ -1,7 +1,8 @@
 .detailsContainer {
     display: grid;
     grid-template-columns: 50% 50%;
-
+    border-bottom: 1px solid var(--black);
+    padding-bottom: var(--y-margin);
 }
 
 .detailsContainer aside {
@@ -183,7 +184,7 @@
         right: 0;
         gap: 12px;
         padding: 12px;
-        margin-bottom: 30px;
+        /* margin-bottom: 30px; */
     }
 
     .launchBtn h4 {
