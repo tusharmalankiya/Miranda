@@ -9,8 +9,15 @@
   font-family: var(--font-secondary);
   font-size: 16px;
 
-  
 }
+
+.header > a{
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
 .menuLogoContainer {
 display: flex;
 flex-direction: row;
