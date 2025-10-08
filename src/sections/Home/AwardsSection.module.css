@@ -165,7 +165,7 @@
 @media (max-width: 575.98px) {
     .awards {
        padding-top: 30px;
-        padding-bottom: 30px;
+        /* padding-bottom: 30px; */
     }
 
     .topAwardsRow>div>img {

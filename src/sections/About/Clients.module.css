@@ -87,11 +87,11 @@ font-weight: 500;
 
 @media (max-width: 575.98px){
     .mainTitle{
-        font-size: 52px;
+        font-size: 13vw;
         text-align: center;
     }
     .mainTitleContainer .num{
-        font-size: 42px;
+        font-size: 11vw;
     }
 
     .cardsContainer{

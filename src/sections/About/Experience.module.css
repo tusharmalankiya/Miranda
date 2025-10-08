@@ -172,11 +172,13 @@ font-weight: 500;
         line-height: 100%;
         /* position: relative;
         top: 0.2em; */
+        position: relative;
+        top: 0.2em;
     }
 
     .banner{
         margin-bottom: 10px;
-        margin-top: 20px;
+        /* margin-top: 20px; */
         overflow: hidden;
     }
 
