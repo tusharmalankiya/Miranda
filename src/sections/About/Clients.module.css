@@ -1,6 +1,6 @@
 .titleContainer>div:first-child {
     border: none;
-    margin: none;
+    margin: 0;
 }
 
 .cardsContainer {
