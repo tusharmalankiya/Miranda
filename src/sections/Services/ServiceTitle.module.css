@@ -31,8 +31,21 @@
     text-transform: uppercase;
     position: relative;
     top: 0.1em;
-
 }
+
+.bannerWrapper {
+  overflow: hidden;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.bannerTrack {
+  display: flex;
+  width: max-content;
+  animation: scroll 10s linear infinite;
+}
+
 
 .awardsMainTitle{
     border-top: 1px solid var(--black);
@@ -58,6 +71,19 @@ color: var(--black);
 text-align: center;
 }
 
+.bannerWrapper:hover .bannerTrack {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
 
 @media (max-width: 575.98px){
 

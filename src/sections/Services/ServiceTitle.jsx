@@ -7,18 +7,27 @@ const ServiceTitle = () => {
             <div className={styles.titleContainer}>
                 {/* <MainTitle mainTitleName="Services Made For Growth" /> */}
                 <div className={`${styles.awardsMainTitle}`}>
-                            <div className={styles.mainTitleContainer}>
-                                <h2 className={styles.mainTitle}>
-                                    Services Made For Growth
-                                </h2>
-                                </div>
-                        </div>
+                    <div className={styles.mainTitleContainer}>
+                        <h2 className={styles.mainTitle}>
+                            Services Made For Growth
+                        </h2>
+                    </div>
+                </div>
             </div>
             <div className={styles.subTitleContainer}>
-                <div className={styles.content}>
-                    <span>Branding - Marketing - website - </span>
-                    <span>Branding - Marketing - website - </span>
-                    <span>Branding - Marketing - website - </span>
+                <div className={styles.bannerWrapper}>
+                    <div className={styles.bannerTrack}>
+                        <div className={styles.content}>
+                            <span>Branding - Marketing - website - </span>
+                            <span>Branding - Marketing - website - </span>
+                            <span>Branding - Marketing - website - </span>
+                        </div>
+                        <div className={styles.content}>
+                            <span>Branding - Marketing - website - </span>
+                            <span>Branding - Marketing - website - </span>
+                            <span>Branding - Marketing - website - </span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
