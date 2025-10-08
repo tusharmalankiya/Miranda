@@ -12,9 +12,9 @@
   transition: background 0.3s ease;
 }
 
-.categoryContainer:hover {
+/* .categoryContainer:hover {
   background: rgba(0, 0, 0, 0.03);
-}
+} */
 
 .categoryWrapper:last-child {
     border-bottom: 1px solid var(--black);

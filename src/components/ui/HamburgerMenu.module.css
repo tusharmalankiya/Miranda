@@ -21,7 +21,7 @@
 
 .line {
   display: block;
-  height: 3px;
+  height: 2px;
   width: 100%;
   background-color: #000;
   transition: all 0.4s ease;
@@ -30,7 +30,7 @@
 
 /* Transform into "X" when active */
 .active .line1 {
-  transform: rotate(45deg) translate(5px, 6px);
+  transform: rotate(45deg) translate(-0.1vw, -0.1vw);
   background-color: #fff;
 }
 
