@@ -50,6 +50,14 @@ body{
   margin:auto;
 }
 
+img{
+  transition: transform 0.5s ease; /* smooth zoom transition */
+  cursor: pointer;
+}
+img:hover {
+  transform: scale(0.95); /* zoom in slightly */
+}
+
 .container{
   margin: 30px 20px;
   overflow: hidden;
