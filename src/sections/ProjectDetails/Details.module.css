@@ -66,7 +66,6 @@
     overflow: hidden;
 }
 
-/* Text styling */
 .btnText {
     font-family: var(--font-primary);
     font-style: normal;
@@ -79,30 +78,23 @@
     transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-/* Icon styling */
 .btnIcon {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, 50%);
-    /* start below */
     opacity: 0;
     transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-/* Hover effect: hide text, show icon */
 .btnContainer:hover .btnText {
     transform: translateY(-100%);
-    /* move text up */
     opacity: 0;
-    /* fade out */
 }
 
 .btnContainer:hover .btnIcon {
     transform: translate(-50%, -50%);
-    /* center icon */
     opacity: 1;
-    /* fade in */
 }
 
 .client {
@@ -136,11 +128,11 @@
     margin-left: 10px;
 }
 
-.launchBtnContainer{
+.launchBtnContainer {
     position: absolute;
     bottom: 0px;
     right: 0px;
-    margin-top:20px;
+    margin-top: 20px;
     /* width: 100%; */
 }
 
@@ -151,31 +143,32 @@
     gap: 1.7708vw;
     padding: 1.354vw 1.5625vw;
     align-items: center;
-    position:relative;
+    position: relative;
     z-index: 10;
     transition: color 1s ease;
     overflow: hidden;
 }
 
-.launchBtn::before{
+.launchBtn::before {
     content: "";
     position: absolute;
-    top:0;
-    left:0;
+    top: 0;
+    left: 0;
     height: 100%;
     width: 0%;
     z-index: 0;
     transition: width 1s ease-in-out;
-}
-
-.launchBtn:hover::before{
-    width: 100%;
-    color: var(--bg-color);
-    cursor: pointer;
+    /* display: block; */
     background-color: var(--black);
 }
 
-.launchBtnTextContainer{
+.launchBtn:hover::before {
+    width: 100%;
+    color: var(--bg-color);
+    cursor: pointer;
+}
+
+.launchBtnTextContainer {
     z-index: 1;
     position: relative;
     left: -42%;
@@ -193,10 +186,12 @@
     position: relative;
     top: 0.1em;
     white-space: nowrap;
+    transition: color 1s ease-in-out;
 
 }
-.launchBtn:hover .launchBtnTextContainer{
-color: var(--bg-color);
+
+.launchBtn:hover .launchBtnTextContainer {
+    color: var(--bg-color);
 }
 
 .launchBtnIcon {
@@ -207,35 +202,39 @@ color: var(--bg-color);
     z-index: 1;
 }
 
- .launchBtn:hover .launchBtnIcon{
+.launchBtn:hover .launchBtnIcon {
     color: var(--bg-color);
 }
 
 
-.leftArrow{
+.leftArrow {
     position: relative;
     left: -50%;
-    transition: left 1s ease-in-out;
+    transition: left 1s ease-in-out, color 1s ease-in-out;
 }
 
-.rightArrow{
+.rightArrow {
     position: relative;
     left: -42%;
-        transition: left 1s ease-in-out;
+    transition: left 1s ease-in-out, color 1s ease-in-out;
 
 }
 
-.launchBtn:hover .leftArrow{
+.launchBtn:hover .leftArrow {
     left: 0%;
 
 }
-.launchBtn:hover .launchBtnTextContainer{
+
+.launchBtn:hover .launchBtnTextContainer {
     left: 0;
 
 }
 
-.launchBtn:hover .rightArrow{
+.launchBtn:hover .rightArrow {
     left: 50%;
+    /* color: var(--black); */
+
+
 }
 
 @media (max-width: 575.98px) {
@@ -243,7 +242,7 @@ color: var(--bg-color);
         display: flex;
         flex-direction: column;
         border-bottom: 1px solid var(--black);
-        
+
     }
 
     .detailsContainer aside {
@@ -297,17 +296,18 @@ color: var(--bg-color);
         line-height: 100%;
     }
 
-    .launchBtnContainer{
+    .launchBtnContainer {
         position: static;
         float: right;
         right: 0;
         width: fit-content;
         margin-top: 20px;
     }
+
     .launchBtn {
         gap: 12px;
         padding: 12px;
-         width: 176px;
+        width: 176px;
         /* margin-bottom: 30px; */
     }
 

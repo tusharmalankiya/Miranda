@@ -16,9 +16,6 @@ const Header = () => {
                     <div className={styles.menuLogoContainer}>
                         <span>Menu</span>
                         <HamburgerMenu />
-                        {/* <div className={styles.menuContainer}>  
-                            <img className={styles.barsIcon} src={bars} alt="hamburger menu" />
-                        </div> */}
                     </div>
                 </div>
             </header>

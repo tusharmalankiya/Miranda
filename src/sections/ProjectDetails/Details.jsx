@@ -76,7 +76,6 @@ const LaunchBtn = ({ content }) => {
             <svg className={`${styles.launchBtnIcon} ${styles.rightArrow}`} width="122" height="38" viewBox="0 0 122 38" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M0 18.591L120.312 17.941M103.125 1.02698C105.875 6.66498 113.3 17.94 121 17.94C115.042 18.157 105.466 25.746 103.125 36.805" stroke="currentColor" strokeWidth="2" />
             </svg>
-            {/* <img src={arrowIcon} alt="" /> */}
         </div>
     </>)
 }

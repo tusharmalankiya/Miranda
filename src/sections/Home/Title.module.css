@@ -6,6 +6,8 @@
   overflow: hidden;
   padding: 0;
   background: #1D1D1B;
+    animation: fadeIn 0.8s ease-out forwards;;
+
   
 }
 .titleContainer h1 {
@@ -22,6 +24,10 @@
   line-height: 61%;
 }
 
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 /* Extra small devices (portrait phones, <576px) */
 @media (max-width: 575.98px) { }
 
