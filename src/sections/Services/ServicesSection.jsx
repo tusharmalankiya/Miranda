@@ -10,8 +10,11 @@ const ServicesSection = () => {
         <section className="container">
             <div className={styles.servicesContainer}>
                 <aside>
-                    <img src={trophyImg} alt="img" />
+                    <div className={`${styles.servicesImgContainer} img-container`}>
+                        <img src={trophyImg} alt="img" />
+                    </div>
                     <div className={styles.title}>
+
                         <img src={xIcon} alt="cross 1" />
                         <h3>Selected Services</h3>
                         <img src={xIcon} alt="cross 2" />
@@ -53,7 +56,7 @@ const ServicesSection = () => {
 export default ServicesSection;
 
 
-const ServiceCard = ({ num, heading, content, status=false }) => {
+const ServiceCard = ({ num, heading, content, status = false }) => {
     const [isOpen, setIsOpen] = useState(status);
     const [height, setHeight] = useState(0);
     const contentRef = useRef(null);

@@ -77,7 +77,9 @@ export default CardsSection;
 const Card = ({ cardImage, cardNum, cardTitle, cardHeading, cardContent }) => {
     return (<>
         <div className={styles.cardContainer}>
-            <img src={cardImage} alt="card image" />
+            <div className={`${styles.cardImgContainer} img-container`}>
+                <img src={cardImage} alt="card image" />
+            </div>
             <div className={styles.contentContainer}>
                 <div className={styles.top}>
                     <h3>{cardNum}</h3>

@@ -6,12 +6,19 @@
 
 }
 
-.cardContainer .cardImage {
+.imgContainer{
     height: 24.21875vw;
-    object-fit: cover;
     margin-bottom: 1.5625vw;
     width: 100%;
+    display: inline-block;
+
+}
+
+.cardContainer .cardImage {
+    object-fit: cover;
     background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
     /* background-position: center; */
 
 }
@@ -56,9 +63,14 @@
         border: none;
     }
 
-    .cardContainer .cardImage{
+    .imgContainer{
         height: 200px;
         width: 100%;
+
+    }
+
+    .cardContainer .cardImage{
+        height: 100%;
     }
 
     .cardContainer{

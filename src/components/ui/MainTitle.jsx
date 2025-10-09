@@ -7,10 +7,14 @@ const MainTitle = ({ mainTitleName, mainTitleImg, titleSpan }) => {
                 <h2 className={styles.mainTitle}>
                     {mainTitleName}
                 </h2>
-                {mainTitleImg && <img src={mainTitleImg} alt="mainTitleImg" />}
+                {mainTitleImg &&
+                    <div className={`${styles.imgContainer} img-container`}>
+                        <img src={mainTitleImg} alt="mainTitleImg" />
+                    </div>
+                }
                 {titleSpan && <span className={`${styles.mainTitle} ${styles.num}`}>{titleSpan}</span>}
             </div>
-        </div> 
+        </div>
     </>)
 }
 

@@ -13,7 +13,9 @@ const AboutMe = () => {
                     <Paragraph SecondPara={`With 5+ years of experience and Amsterdam-based independent Designer  and Developer with focus on Art direction, Motion and Branding.`} />
                     {/* <p>With 5+ years of experience and Amsterdam-based independent Designer  and Developer with focus on Art direction, Motion and Branding.</p> */}
                 </aside>
-                <img src={aboutMeImg} alt="about-me-img" />
+                <div className={styles.imgContainer}>
+                    <img src={aboutMeImg} alt="about-me-img" />
+                </div>
             </div>
         </section>
     </>)

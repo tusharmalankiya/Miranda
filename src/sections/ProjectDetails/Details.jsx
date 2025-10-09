@@ -8,7 +8,9 @@ const Details = () => {
         <section className="container">
             <div className={styles.detailsContainer}>
                 <aside>
-                    <img src={detailsImg} alt="" />
+                    <div className={`${styles.imgContainer} img-container`}>
+                        <img src={detailsImg} alt="" />
+                    </div>
                 </aside>
                 <div className={styles.detailsContentContainer}>
                     <div className={styles.header}>
@@ -34,7 +36,6 @@ const Details = () => {
            Himalayan foothills. We wanted to celebrate the wonderful world of Om Swami through a series of smooth illustrations and transitions, basing the main navigation on Monk, Author, Entrepreneur and Spiritual Journey.`}
                     />
                     <div className={styles.launchBtn}>
-
 
                         <h4>Launch site</h4>
 

@@ -1,7 +1,7 @@
 @import "./fonts.css";
 @import "./domain-fonts.css";
 
-*{
+* {
   margin: 0;
   padding: 0;
 }
@@ -23,7 +23,7 @@
 
   --black: #1D1D1B;
 
-/* 
+  /* 
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400; */
@@ -39,23 +39,37 @@
   --x-margin: 20px;
   --y-margin: 30px;
 }
+
 /* 
 html{
     scroll-behavior: smooth;
 
 } */
 
-body{
+body {
   max-width: 1920px;
-  margin:auto;
+  margin: auto;
 }
 
-.container{
+.img-container {
+  overflow: hidden;
+}
+
+.img-container img {
+  transition: 0.25s ease-in-out;
+}
+
+.img-container img:hover {
+  scale: 1.1;
+}
+
+.container {
   margin: 30px 20px;
   overflow: hidden;
   box-sizing: border-box;
   color: var(--black);
 }
+
 /* a {
   font-weight: 500;
   color: #646cff;
@@ -96,45 +110,47 @@ button:focus,
 button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 } */
-@media  (max-width: 992px) { 
-  :root{
+@media (max-width: 992px) {
+  :root {
     --x-margin: 12px;
     --y-margin: 15px;
   }
-  .container{
+
+  .container {
     margin: var(--y-margin) var(--x-margin);
   }
- }
+}
 
- @media (max-width: 575.98px) {
-  :root{
+@media (max-width: 575.98px) {
+  :root {
     --x-margin: 10px;
     --y-margin: 30px;
   }
-  .container{
-    margin:  var(--y-margin) var(--x-margin);
-  }
- }
 
- 
+  .container {
+    margin: var(--y-margin) var(--x-margin);
+  }
+}
+
+
 /* Extra small devices (portrait phones, <576px) */
-@media (max-width: 575.98px) { }
+@media (max-width: 575.98px) {}
 
 /* Small devices (landscape phones, ≥576px) */
-@media (min-width: 576px) and (max-width: 767.98px) {  }
+@media (min-width: 576px) and (max-width: 767.98px) {}
 
 /* Medium devices (tablets, ≥768px) */
-@media (min-width: 768px) and (max-width: 991.98px) {  }
+@media (min-width: 768px) and (max-width: 991.98px) {}
 
 /* Large devices (desktops, ≥992px) */
-@media (min-width: 992px) and (max-width: 1199.98px) {  }
+@media (min-width: 992px) and (max-width: 1199.98px) {}
 
 /* Extra large devices (large desktops, ≥1200px) */
-@media (min-width: 1200px) and (max-width: 1399.98px) {  }
+@media (min-width: 1200px) and (max-width: 1399.98px) {}
 
 /* XXL devices (very large screens, ≥1400px) */
 @media (min-width: 1400px) and (max-width: 1919.98px) {
-/* .container{
+  /* .container{
   width: 1400px;
   margin-left: auto;
   padding: 0 20px;
@@ -144,11 +160,12 @@ button:focus-visible {
 
 
 @media (prefers-color-scheme: light) {
-  :root {
-  }
+  :root {}
+
   a:hover {
     color: #747bff;
   }
+
   button {
     background-color: #f9f9f9;
   }

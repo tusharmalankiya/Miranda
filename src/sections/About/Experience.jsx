@@ -38,7 +38,9 @@ const Experience = () => {
                             <h2 className={styles.mainTitle}>
                                 {`Publication`}
                             </h2>
-                            <img src={mainTitleImg2} alt="mainTitleImg" />
+                            <div className={`${styles.imgContainer} img-container`}>
+                                <img src={mainTitleImg2} alt="mainTitleImg" />
+                            </div>
                         </div>
                     </div>
                     {/* <MainTitle mainTitleName="Publication" mainTitleImg={mainTitleImg2} /> */}

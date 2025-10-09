@@ -94,7 +94,7 @@
 /* Medium devices (tablets, ≥768px) */
 @media (min-width: 768px) and (max-width: 991.98px) {
 
-h2 {
+.titleContainer h2 {
     font-size: 29px;
     width: 100%;
     padding-top: 8px;
@@ -118,7 +118,7 @@ h2 {
 
 /* Large devices (desktops, ≥992px) */
 @media (min-width: 992px) and (max-width: 1199.98px) {
- h2 {
+ .titleContainer h2 {
     font-size: 4.2vw;
     padding-top: 10px;
   }
@@ -142,7 +142,7 @@ h2 {
 /* Extra large devices (large desktops, ≥1200px) */
 @media (min-width: 1200px) and (max-width: 1399.98px) {
 
- h2 {
+ .titleContainer h2 {
     font-size: 4.2vw;
   }
 
@@ -159,7 +159,7 @@ h2 {
 
 /* XXL devices (very large screens, ≥1400px) */
 @media (min-width: 1400px) and (max-width: 1919.98px) {
- h2 {
+ .titleContainer h2 {
     font-size: 4.2vw;
   }
 

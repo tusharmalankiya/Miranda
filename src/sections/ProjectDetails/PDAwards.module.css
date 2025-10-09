@@ -5,13 +5,17 @@
     display: flex;
     gap: 2.44791vw;
 }
-
-.awardsContainer aside img {
+.imgContainer{
     box-sizing: border-box;
     width: 24.270vw;
     height: 33.85vw;
     padding: 2.6041vw;
     border: 1px solid #1D1D1B;
+}
+.imgContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .awardCardsContainer {
@@ -70,7 +74,7 @@
     .awardsContainer aside{
         display: none;
     }
-    .awardsContainer aside img {
+    .imgContainer {
        display: none;
     }
     .awardCardsContainer {

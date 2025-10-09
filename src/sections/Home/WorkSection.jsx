@@ -10,17 +10,21 @@ const WorkSection = () => {
         <section className="container">
             <div className={styles.workSection}>
                 <div className={`${styles.workCard} ${styles.br} ${styles.pr}`}>
-                    <img src={workImg1} alt="" />
+                    <div className={`${styles.workCardImgContainer} img-container`}>
+                        <img src={workImg1} alt="" />
+                    </div>
                     <TitleCumTag title={`aRGOR-haereus`} tag={`Latest`} />
-                    <Paragraph 
-                    SecondPara={`Argor-Heraeus, the world’s largest provider of precious metals along the supply chain. Dive in and explore the Golden Link.`}
+                    <Paragraph
+                        SecondPara={`Argor-Heraeus, the world’s largest provider of precious metals along the supply chain. Dive in and explore the Golden Link.`}
                     />
                 </div>
                 <div className={`${styles.workCard} ${styles.pl}`}>
-                    <img src={workImg2} alt="" />
+                    <div className={`${styles.workCardImgContainer} img-container`}>
+                        <img src={workImg2} alt="" />
+                    </div>
                     <TitleCumTag title={`Books Of Eye`} />
                     <Paragraph
-                    SecondPara={`The Books of Ye is a conceptual NFT web experience depicting the five Books of Moses, in which each instance of God is replaced with Ye (Kanye West).`}
+                        SecondPara={`The Books of Ye is a conceptual NFT web experience depicting the five Books of Moses, in which each instance of God is replaced with Ye (Kanye West).`}
                     />
                 </div>
             </div>

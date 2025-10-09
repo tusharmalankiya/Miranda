@@ -8,7 +8,6 @@ import PDAwards from "../sections/ProjectDetails/PDAwards";
 const ProjectDetails = () => {
     return (<>
         <Details />
-        {/* <Gallery /> */}
         <Gallery />
         <PDAwards />
         <WorkSection />

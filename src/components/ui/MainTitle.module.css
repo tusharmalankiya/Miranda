@@ -1,37 +1,49 @@
-.awardsMainTitle{
+.awardsMainTitle {
     border-top: 1px solid var(--black);
     border-bottom: 1px solid var(--black);
 }
-.mainTitleContainer{
+
+.mainTitleContainer {
     display: flex;
     height: 10vw;
+    width: 100%;
     overflow: hidden;
     justify-content: space-between;
     /* padding: 30px 0; */
     margin: var(--y-margin) 0;
 }
 
-.mainTitle{
-font-family: var(--font-primary);
-font-style: normal;
-font-weight: 600;
-font-size: 13.3vw;
-line-height: 12.7vw;
-text-transform: uppercase;
-color: var(--black);
-text-align: center;
+.mainTitle {
+    font-family: var(--font-primary);
+    font-style: normal;
+    font-weight: 600;
+    font-size: 13.3vw;
+    line-height: 12.7vw;
+    text-transform: uppercase;
+    color: var(--black);
+    text-align: center;
 }
 
-.mainTitleContainer img{
-height: 10vw;
-width: auto;
-border: 1px solid var(--black);
+.imgContainer {
+    display: inline-block;
+    overflow: hidden;
+    height: auto;
+    width: auto;
+    border: 1px solid var(--black);
+    height: 10vw;
 }
 
-.mainTitleContainer .num{
-font-family: var(--font-primary-lc);
-font-style: normal;
-font-weight: 500;
+.imgContainer img {
+    /* display: block; */
+    height: 100%;
+    width: auto;
+}
+
+
+.mainTitleContainer .num {
+    font-family: var(--font-primary-lc);
+    font-style: normal;
+    font-weight: 500;
     font-size: 11.5vw;
     line-height: 12vw;
 }

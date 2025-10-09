@@ -11,15 +11,24 @@ const AwardsSection = () => {
                 <div className={styles.topAwardsRow}>
                     <div>
                         <h2>The</h2>
+                        <div className="img-container">
+                            
                         <img src={firstImg} alt="firstImg" />
+                        </div>
                         <h2>Pixel</h2>
                     </div>
+                    <div className="img-container">
+
                     <img src={secondImg} alt="secondImg" />
+                    </div>
                 </div>
                 <div className={styles.bottomAwardsRow}>
                     <div className={styles.leftAwardsBlock}>
-                        <div className={styles.firstRow}>
+                        <div className={`${styles.firstRow}`}>
+                            <div className="img-container">
+
                             <img src={thirdImg} alt="" />
+                            </div>
                             <h2>Perfect</h2>
                         </div>
 

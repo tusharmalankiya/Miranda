@@ -6,7 +6,9 @@ const PDAwards = () => {
         <div className="container">
             <div className={styles.awardsContainer}>
                 <aside>
-                    <img src={trophyImg} alt="trophy" />
+                    <div className={`${styles.imgContainer} img-container`}>
+                        <img src={trophyImg} alt="trophy" />
+                    </div>
                 </aside>
                 <div className={styles.awardCardsContainer}>
                     <AwardCard
