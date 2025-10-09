@@ -6,6 +6,7 @@ import FrontArrow from "./../../assets/images/frontArraw.svg"
 import BackArrow from "./../../assets/images/backArraw.svg"
 import Paragraph from "../../components/ui/Paragraph";
 import TitleCumTag from "../../components/ui/TitleCumTag";
+import { FaArrowRightLong } from "react-icons/fa6";
 
 
 const About = () => {
@@ -32,13 +33,7 @@ const About = () => {
                             firstPara={`Argor-Heraeus, the world’s largest provider of precious metals along the supply chain. Dive in and explore the Golden Link.`}
                         />
                     </div>
-                    <div className={styles.middleButton}>
-                        <img src={BackArrow} alt="" />
-                        <span>
-                            Explore All Work
-                        </span>
-                        <img src={FrontArrow} alt="" />
-                    </div>
+                    <ExploreBtn content={`Explore All Work`} />
                 </div>
                 <div className={styles.aboutRight}>
                     <div className="img-container">
@@ -59,3 +54,22 @@ const About = () => {
 }
 
 export default About;
+
+
+const ExploreBtn = ({ content }) => {
+    return (<>
+        <div className={styles.middleButton}>
+            <svg className={styles.btnIcon} width="112" height="3" viewBox="0 0 112 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="1" y="1" width="110" height="1" fill="currentColor" stroke="currentColor" strokeWidth="1" />
+            </svg>
+
+            <span className={styles.btnText}>
+                {content}
+            </span>
+            <svg className={styles.btnIcon} width="122" height="38" viewBox="0 0 122 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 18.591L120.312 17.941M103.125 1.02698C105.875 6.66498 113.3 17.94 121 17.94C115.042 18.157 105.466 25.746 103.125 36.805" stroke="currentColor" strokeWidth="2" />
+            </svg>
+
+        </div>
+    </>)
+}

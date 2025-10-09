@@ -48,7 +48,7 @@
   gap: 20px;
 }
 
-
+/* 
 .middleButton {
   border: 1px solid var(--black);
   display: flex;
@@ -58,15 +58,72 @@
   padding: 30px;
   padding-bottom: 22px;
   font-family: var(--font-primary);
-  /* font-size: 60px; */
   font-size: 2.8VW;
   text-transform: uppercase;
-
 }
 
 .middleButton img {
   width: 120px;
-  /* height: 5px; */
+  height: 100%;
+} */
+ 
+.middleButton {
+  position: relative; /* needed for pseudo-element */
+  border: 1px solid var(--black);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  padding-bottom: 22px;
+  font-family: var(--font-primary);
+  font-size: 2.8vw;
+  text-transform: uppercase;
+  overflow: hidden; 
+  cursor: pointer;
+  color: var(--black); /* initial text color */
+  transition: color 1s ease; /* smooth text color change */
+
+}
+
+/* Pseudo-element for sliding background */
+.middleButton::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  border-bottom-right-radius: 1000px;
+  height: 100%; /* start collapsed */
+  background-color: var(--black);
+  z-index: 0; /* behind text */
+  transition: width 0.5s ease;
+}
+
+/* Bring text above pseudo-element */
+.middleButton span {
+  position: relative;
+  z-index: 1;
+  transition: color 0.5s ease;
+}
+
+/* Hover effect */
+.middleButton:hover::before {
+  width: 120%; /* expand from bottom to top */
+}
+
+.middleButton:hover span {
+  color: var(--bg-color); /* change text color */
+}
+
+.middleButton:hover .btnIcon{
+  color: var(--bg-color);
+}
+
+.btnIcon{
+  width: 7vw;
+  position: relative;
+  z-index: 1;
 }
 
 .aboutLeft {
@@ -107,9 +164,6 @@
     /* margin-top: 20px; */
   }
  
-  .about img{
-    /* margin-bottom: 10px; */
-  }
   .about h2 {
 font-size: 50px !important;
     width: 100%;
@@ -145,18 +199,22 @@ font-size: 50px !important;
 
 
 
-  .about .middleButton img {
+  /* .about .middleButton img {
     width: 20px;
-  }
+  } */
+
+  .btnIcon{
+  width: 15vw;
+}
 
   .middleButton span {
     font-size: 40px;
   }
 
-  .middleButton {
+  /* .middleButton {
     padding: 8px;
     padding-bottom: 6px;
-  }
+  } */
 
 }
 
@@ -187,9 +245,9 @@ font-size: 50px !important;
     gap: 8px;
   }
 
-  .about .middleButton img {
+  /* .about .middleButton img {
     width: 30px;
-  }
+  } */
 
   .middleButton span {
     font-size: 16px;
@@ -225,9 +283,9 @@ font-size: 50px !important;
     padding-left: 10px;
   }
 
-  .about .middleButton img {
+  /* .btnIcon {
     width: 42px;
-  }
+  } */
 
   .middleButton span {
     font-size: 20px;
@@ -263,10 +321,10 @@ font-size: 50px !important;
     font-size: 3.6vw;
     padding-top: 10px;
   }
-
-  .middleButton img {
+/* 
+  .btnIcon {
     width: 64px;
-  }
+  } */
 
   .about .middleButton {
     font-size: 28px;
@@ -297,10 +355,10 @@ font-size: 50px !important;
   .aboutRight h2 {
     font-size: 3.6vw;
   }
-
-  .middleButton img {
+/* 
+  .btnIcon {
     width: 70px;
-  }
+  } */
 
   .about .middleButton {
     font-size: 32px;
@@ -317,8 +375,8 @@ font-size: 50px !important;
     font-size: 3.6vw;
   }
 
-  .middleButton img {
+  /* .btnIcon {
     width: 90px;
-  }
+  } */
 
 }
