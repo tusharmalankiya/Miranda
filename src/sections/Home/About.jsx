@@ -2,11 +2,9 @@ import styles from "./About.module.css";
 import aboutLeft from "./../../assets/images/about-left.png"
 import aboutMiddle from "./../../assets/images/about-middle.png"
 import aboutRight from "./../../assets/images/about-right.png"
-import FrontArrow from "./../../assets/images/frontArraw.svg"
-import BackArrow from "./../../assets/images/backArraw.svg"
 import Paragraph from "../../components/ui/Paragraph";
 import TitleCumTag from "../../components/ui/TitleCumTag";
-import { FaArrowRightLong } from "react-icons/fa6";
+
 
 
 const About = () => {

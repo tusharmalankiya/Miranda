@@ -1,7 +1,7 @@
 import styles from "./Details.module.css";
 import detailsImg from "./../../assets/images/project-details/details.png";
 import Paragraph from "./../../components/ui/Paragraph";
-import arrowIcon from "./../../assets/icons/arrow.svg";
+// import arrowIcon from "./../../assets/icons/arrow.svg";
 import { IoIosLink } from "react-icons/io";
 
 
@@ -37,12 +37,10 @@ const Details = () => {
            and serial entrepreneur who resides in the  
            Himalayan foothills. We wanted to celebrate the wonderful world of Om Swami through a series of smooth illustrations and transitions, basing the main navigation on Monk, Author, Entrepreneur and Spiritual Journey.`}
                     />
-                    <div className={styles.launchBtn}>
-
-                        <h4>Launch site</h4>
-
-                        <img src={arrowIcon} alt="" />
+                    <div className={styles.launchBtnContainer}>
+                        <LaunchBtn content={`Launch site`} />
                     </div>
+
                 </div>
             </div>
         </section>
@@ -63,4 +61,22 @@ const Btn = ({ content }) => {
         </div>
     </>)
 
+}
+
+
+const LaunchBtn = ({ content }) => {
+    return (<>
+        <div className={styles.launchBtn}>
+            <svg className={`${styles.launchBtnIcon} ${styles.leftArrow}`} width="122" height="38" viewBox="0 0 122 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 18.591L120.312 17.941M103.125 1.02698C105.875 6.66498 113.3 17.94 121 17.94C115.042 18.157 105.466 25.746 103.125 36.805" stroke="currentColor" strokeWidth="2" />
+            </svg>
+            <div className={styles.launchBtnTextContainer}>
+                <h4>{content}</h4>
+            </div>
+            <svg className={`${styles.launchBtnIcon} ${styles.rightArrow}`} width="122" height="38" viewBox="0 0 122 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 18.591L120.312 17.941M103.125 1.02698C105.875 6.66498 113.3 17.94 121 17.94C115.042 18.157 105.466 25.746 103.125 36.805" stroke="currentColor" strokeWidth="2" />
+            </svg>
+            {/* <img src={arrowIcon} alt="" /> */}
+        </div>
+    </>)
 }

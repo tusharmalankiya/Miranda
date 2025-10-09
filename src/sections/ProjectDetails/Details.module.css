@@ -31,6 +31,7 @@
 .detailsContentContainer {
     padding-left: var(--y-margin);
     position: relative;
+    padding-bottom: 80px;
 }
 
 .header {
@@ -135,19 +136,54 @@
     margin-left: 10px;
 }
 
-
-.launchBtn {
+.launchBtnContainer{
     position: absolute;
     bottom: 0px;
     right: 0px;
+    margin-top:20px;
+    /* width: 100%; */
+}
+
+.launchBtn {
+    width: 22.70vw;
     border: 1px solid var(--black);
     display: flex;
     gap: 1.7708vw;
     padding: 1.354vw 1.5625vw;
     align-items: center;
+    position:relative;
+    z-index: 10;
+    transition: color 1s ease;
+    overflow: hidden;
 }
 
-.launchBtn h4 {
+.launchBtn::before{
+    content: "";
+    position: absolute;
+    top:0;
+    left:0;
+    height: 100%;
+    width: 0%;
+    z-index: 0;
+    transition: width 1s ease-in-out;
+}
+
+.launchBtn:hover::before{
+    width: 100%;
+    color: var(--bg-color);
+    cursor: pointer;
+    background-color: var(--black);
+}
+
+.launchBtnTextContainer{
+    z-index: 1;
+    position: relative;
+    left: -42%;
+    transition: left 1s ease-in-out;
+
+}
+
+.launchBtnTextContainer h4 {
     font-family: var(--font-primary);
     font-style: normal;
     font-weight: 600;
@@ -156,11 +192,50 @@
     text-transform: uppercase;
     position: relative;
     top: 0.1em;
+    white-space: nowrap;
+
+}
+.launchBtn:hover .launchBtnTextContainer{
+color: var(--bg-color);
 }
 
-.launchBtn img {
+.launchBtnIcon {
+    flex-shrink: 0;
     width: 6.40625vw;
-    height: 1.979vw
+    height: 1.979vw;
+    position: relative;
+    z-index: 1;
+}
+
+ .launchBtn:hover .launchBtnIcon{
+    color: var(--bg-color);
+}
+
+
+.leftArrow{
+    position: relative;
+    left: -50%;
+    transition: left 1s ease-in-out;
+}
+
+.rightArrow{
+    position: relative;
+    left: -42%;
+        transition: left 1s ease-in-out;
+
+}
+
+.launchBtn:hover .leftArrow{
+    left: 0%;
+
+}
+.launchBtn:hover .launchBtnTextContainer{
+    left: 0;
+
+}
+
+.launchBtn:hover .rightArrow{
+    left: 50%;
 }
 
 @media (max-width: 575.98px) {
@@ -168,6 +243,7 @@
         display: flex;
         flex-direction: column;
         border-bottom: 1px solid var(--black);
+        
     }
 
     .detailsContainer aside {
@@ -187,6 +263,7 @@
 
     .detailsContentContainer {
         padding-left: 0;
+        padding-bottom: 0;
         position: relative;
     }
 
@@ -220,23 +297,26 @@
         line-height: 100%;
     }
 
-    .launchBtn {
-        margin-top: 20px;
+    .launchBtnContainer{
         position: static;
-        width: fit-content;
         float: right;
         right: 0;
+        width: fit-content;
+        margin-top: 20px;
+    }
+    .launchBtn {
         gap: 12px;
         padding: 12px;
+         width: 176px;
         /* margin-bottom: 30px; */
     }
 
-    .launchBtn h4 {
+    .launchBtnTextContainer h4 {
         font-size: 26px;
         line-height: 100%;
     }
 
-    .launchBtn img {
+    .launchBtnIcon {
         width: 48px;
         height: 18px;
     }

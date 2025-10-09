@@ -97,19 +97,19 @@
   height: 100%; /* start collapsed */
   background-color: var(--black);
   z-index: 0; /* behind text */
-  transition: width 0.5s ease;
+  transition: width 1s ease;
 }
 
 /* Bring text above pseudo-element */
 .middleButton span {
   position: relative;
   z-index: 1;
-  transition: color 0.5s ease;
+  transition: color 1s ease;
 }
 
 /* Hover effect */
 .middleButton:hover::before {
-  width: 120%; /* expand from bottom to top */
+  width: 200%; /* expand from bottom to top */
 }
 
 .middleButton:hover span {
