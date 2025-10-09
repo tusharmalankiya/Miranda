@@ -2,6 +2,8 @@ import styles from "./Details.module.css";
 import detailsImg from "./../../assets/images/project-details/details.png";
 import Paragraph from "./../../components/ui/Paragraph";
 import arrowIcon from "./../../assets/icons/arrow.svg";
+import { IoIosLink } from "react-icons/io";
+
 
 const Details = () => {
     return (<>
@@ -16,8 +18,8 @@ const Details = () => {
                     <div className={styles.header}>
                         <h3>Om Swami</h3>
                         <div className={styles.headerBtnsContainer}>
-                            <div><span>portfolio</span></div>
-                            <div><span>digital</span></div>
+                            <Btn content={`portfolio`} />
+                            <Btn content={`digital`} />
                         </div>
                     </div>
                     <div className={styles.client}>
@@ -48,3 +50,17 @@ const Details = () => {
 }
 
 export default Details;
+
+
+
+const Btn = ({ content }) => {
+    return (<>
+        <div className={styles.btnContainer}>
+            <span className={styles.btnText}>{content}</span>
+            <i className={styles.btnIcon}>
+                <IoIosLink color="white" size="1.2rem" />
+            </i>
+        </div>
+    </>)
+
+}

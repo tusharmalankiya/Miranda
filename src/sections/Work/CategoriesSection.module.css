@@ -6,7 +6,7 @@
     margin-top: 0;
 }
 .container{
-    margin-bottom: calc(-1*var(--y-margin));
+    margin-bottom: calc(-1*var(--y-margin) + 3px);
 }
 .container h3 {
     position: relative;

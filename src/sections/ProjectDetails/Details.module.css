@@ -10,16 +10,16 @@
     border-right: 1px solid var(--black);
 }
 
-.imgContainer{
+.imgContainer {
     width: 100%;
     height: 100%;
     display: inline-block;
 }
 
-.imgContainer img{
+.imgContainer img {
     width: 100%;
     height: 100%;
-    
+
 }
 
 .detailsContainer img {
@@ -52,28 +52,57 @@
     display: flex;
 }
 
-.headerBtnsContainer div {
+.btnContainer {
     background: var(--black);
     margin-left: 1.041vw;
     padding: 8px 10px;
     height: fit-content;
-
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    overflow: hidden;
 }
 
-.headerBtnsContainer span {
+/* Text styling */
+.btnText {
     font-family: var(--font-primary);
     font-style: normal;
     font-weight: 600;
-    /* font-size: 1.5625vw; */
-    /* line-height: 28px; */
-    /* identical to box height */
     text-transform: uppercase;
     color: var(--bg-color);
     position: relative;
     top: 0.1em;
-
+    display: inline-block;
+    transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
+/* Icon styling */
+.btnIcon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    /* start below */
+    opacity: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hover effect: hide text, show icon */
+.btnContainer:hover .btnText {
+    transform: translateY(-100%);
+    /* move text up */
+    opacity: 0;
+    /* fade out */
+}
+
+.btnContainer:hover .btnIcon {
+    transform: translate(-50%, -50%);
+    /* center icon */
+    opacity: 1;
+    /* fade in */
+}
 
 .client {
     display: flex;
@@ -151,7 +180,8 @@
         width: 100%;
         height: 300px;
     }
-    .imgContainer img{
+
+    .imgContainer img {
         object-fit: cover;
     }
 
@@ -175,7 +205,7 @@
 
     }
 
-    .headerBtnsContainer span {
+    .btnContainer span {
         font-size: 20px;
         top: 0.1em;
     }
