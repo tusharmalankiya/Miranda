@@ -19,7 +19,7 @@ const FadeInOnScroll = ({ children, duration = 1 }) => {
         scrollTrigger: {
           trigger: el.current,
           start: "top 80%", // when top of element hits 80% of viewport
-          toggleActions: "play none none reverse", // play when enters, reverse when leaves
+          toggleActions: "play none none none", // play when enters, reverse when leaves
         },
       }
     );
