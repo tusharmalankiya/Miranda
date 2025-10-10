@@ -1,7 +1,10 @@
+import FadeInOnScroll from "../../FadeInOnScroll";
 import styles from "./MainTitle.module.css";
 
 const MainTitle = ({ mainTitleName, mainTitleImg, titleSpan }) => {
     return (<>
+    <FadeInOnScroll>
+
         <div className={`${styles.awardsMainTitle}`}>
             <div className={styles.mainTitleContainer}>
                 <h2 className={styles.mainTitle}>
@@ -15,6 +18,7 @@ const MainTitle = ({ mainTitleName, mainTitleImg, titleSpan }) => {
                 {titleSpan && <span className={`${styles.mainTitle} ${styles.num}`}>{titleSpan}</span>}
             </div>
         </div>
+                </FadeInOnScroll>
     </>)
 }
 

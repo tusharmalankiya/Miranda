@@ -63,7 +63,10 @@ body {
   box-sizing: border-box;
   color: var(--black);
 }
-
+/* .fade-in{
+  width: 100%;
+  height: 100%;
+} */
 @media (max-width: 992px) {
   :root {
     --x-margin: 12px;

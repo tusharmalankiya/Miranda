@@ -5,11 +5,14 @@ import Paragraph from "./../../components/ui/Paragraph";
 import ArrowOutward from "./../../assets/images/aboutPage/arrowOutward.svg";
 
 import mainTitleImg2 from "./../../assets/images/aboutPage/mainTitle2.png";
+import FadeInOnScroll from "../../FadeInOnScroll";
 
 const Experience = () => {
     return (<>
         <section className="container">
             <div className={styles.experienceContainer}>
+                <FadeInOnScroll>
+
                 <aside>
                     <div className={styles.banner}>
                         <h3 className={styles.banner}>
@@ -30,8 +33,11 @@ const Experience = () => {
                         title="Awwwards Panel"
                         subtitle="from 2018–2021"
                         desc="Whether you're looking for an expert for a cool digital project - or have a full-time job opportunity, you can easily reach me by clicking here."
-                    />
+                        />
                 </aside>
+                        </FadeInOnScroll>
+
+                        <FadeInOnScroll>
                 <div className={styles.publicationContainer}>
                     <div className={`${styles.awardsMainTitle} mainTitleContainer`}>
                         <div className={styles.mainTitleContainer}>
@@ -54,6 +60,7 @@ const Experience = () => {
                     <Publication pubName="Scandinavian Color Trends" pubTitle="Muzli - 2020" />
                     <Publication pubName="Fathers of Type VOL.1" pubTitle="Medium - 2021" />
                 </div>
+                        </FadeInOnScroll>
             </div>
         </section>
     </>)
@@ -61,6 +68,10 @@ const Experience = () => {
 
 const Publication = ({ pubName, pubTitle }) => {
     return (<>
+
+    <div className={styles.publicationFadeInContainer} >
+        <FadeInOnScroll>
+
         <div className={styles.publication}>
             <p>{pubName}</p>
             <div className={styles.pubGoTo}>
@@ -68,17 +79,22 @@ const Publication = ({ pubName, pubTitle }) => {
                 <img src={ArrowOutward} alt="arrowOutward" />
             </div>
         </div>
+        </FadeInOnScroll>
+    </div>
     </>)
 }
 
 const ExperienceCard = ({ title, subtitle, desc }) => {
     return (<>
+
+    <FadeInOnScroll>
         <div className={styles.expCardContainer}>
             <h4>{title}</h4>
             <span>{subtitle}</span>
             {/* <p>{desc}</p> */}
             <Paragraph SecondPara={desc} />
         </div>
+    </FadeInOnScroll>
     </>)
 }
 

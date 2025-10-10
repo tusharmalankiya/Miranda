@@ -3,11 +3,14 @@ import styles from "./ReviewsSection.module.css";
 import profileImage1 from "./../../assets/images/profileImage1.png";
 import profileImage2 from "./../../assets/images/profileImage2.png";
 import profileImage3 from "./../../assets/images/profileImage3.png";
+import FadeInOnScroll from "../../FadeInOnScroll";
 
 const ReviewsSection = () => {
 
     return (<>
         <section className="container">
+            <FadeInOnScroll>
+
             <div className={styles.reviewsSection}>
                 <div className={`${styles.reviewCard} ${styles.rb}`}>
                     <p>"A very promising Creative Director and Interactive Designer given his natural aesthetic taste and innate instinct for functionality"</p>
@@ -43,6 +46,7 @@ const ReviewsSection = () => {
                     </div>
                 </div>
             </div>
+            </FadeInOnScroll>
         </section>
     </>)
 }

@@ -1,8 +1,11 @@
+import FadeInOnScroll from "../../FadeInOnScroll";
 import styles from "./GetInTouchSection.module.css";
 
 const GetInTouchSection = () => {
     return (
         <section className="container">
+            {/* <FadeInOnScroll> */}
+
             <div className={styles.sectionContainer}>
                 <div className={styles.bannerWrapper}>
                     <div className={styles.bannerTrack}>
@@ -21,6 +24,7 @@ const GetInTouchSection = () => {
                     </div>
                 </div>
             </div>
+            {/* </FadeInOnScroll> */}
         </section>
     );
 };

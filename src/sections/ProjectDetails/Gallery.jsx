@@ -6,11 +6,14 @@ import styles from "./Gallery.module.css";
 import gallery1 from "./../../assets/images/project-details/gallery1.png";
 import gallery2 from "./../../assets/images/project-details/gallery2.png";
 import gallery3 from "./../../assets/images/project-details/gallery3.png";
+import FadeInOnScroll from "../../FadeInOnScroll";
 
 const Gallery = () => {
   const images = [gallery1, gallery2, gallery3];
 
   return (
+    <FadeInOnScroll>
+
     <section className="container">
       <Swiper
         slidesPerView="auto"        // auto width per slide
@@ -27,6 +30,7 @@ const Gallery = () => {
         ))}
       </Swiper>
     </section>
+        </FadeInOnScroll>
   );
 };
 

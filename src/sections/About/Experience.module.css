@@ -40,18 +40,21 @@
     margin: 0;
 }
 
+.publicationFadeInContainer{
+
+    border-top: 1px solid var(--black);
+}
 
 
 .publicationContainer .publication {
     display: flex;
     justify-content: space-between;
-    border-top: 1px solid var(--black);
     height: 5.2083vw;
     align-items: center;
 }
 
 
-.publication:last-child {
+.publicationFadeInContainer:last-child {
     border-bottom: 1px solid var(--black);
 }
 

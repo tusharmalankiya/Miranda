@@ -1,15 +1,19 @@
 import styles from "./PDAwards.module.css";
 import trophyImg from "./../../assets/images/project-details/trophy.png";
+import FadeInOnScroll from "../../FadeInOnScroll";
 
 const PDAwards = () => {
     return (<>
         <div className="container">
             <div className={styles.awardsContainer}>
+                <FadeInOnScroll>
+
                 <aside>
                     <div className={`${styles.imgContainer} img-container`}>
                         <img src={trophyImg} alt="trophy" />
                     </div>
                 </aside>
+                </FadeInOnScroll>
                 <div className={styles.awardCardsContainer}>
                     <AwardCard
                         title={`List Of Awards`}
@@ -49,6 +53,8 @@ export default PDAwards;
 
 const AwardCard = ({ title, awards }) => {
     return (<>
+    <FadeInOnScroll>
+
         <div className={styles.CardContainer}>
             <div>
                 <h2>{title}</h2>
@@ -57,5 +63,6 @@ const AwardCard = ({ title, awards }) => {
                 <span key={index}>{text}</span>
             ))}
         </div>
+            </FadeInOnScroll>
     </>)
 }

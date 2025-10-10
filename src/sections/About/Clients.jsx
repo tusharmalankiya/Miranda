@@ -1,19 +1,25 @@
 // import MainTitle from "../../components/ui/MainTitle";
+import FadeInOnScroll from "../../FadeInOnScroll";
 import styles from "./Clients.module.css";
 
 const Clients = () => {
     return (<>
         <section className="container">
+
             <div className={styles.titleContainer}>
-                <div className={`${styles.awardsMainTitle}`}>
-                            <div className={styles.mainTitleContainer}>
-                                <h2 className={styles.mainTitle}>
-                                    Clients & Partners
-                                </h2>
-                             <span className={`${styles.mainTitle} ${styles.num}`}>(06)</span>
-                            </div>
+                    <div className={`${styles.awardsMainTitle}`}>
+                <FadeInOnScroll>
+                        <div className={styles.mainTitleContainer}>
+                            <h2 className={styles.mainTitle}>
+                                Clients & Partners
+                            </h2>
+                            <span className={`${styles.mainTitle} ${styles.num}`}>(06)</span>
                         </div>
+                </FadeInOnScroll>
+                    </div>
                 {/* <MainTitle mainTitleName="Clients & Partners" titleSpan="(06)" /> */}
+                <FadeInOnScroll>
+
                 <div className={styles.cardsContainer}>
                     <div className={styles.cardContainer}>
                         <h3>1</h3>
@@ -32,6 +38,7 @@ const Clients = () => {
                         <h4>And Many More</h4>
                     </div>
                 </div>
+                </FadeInOnScroll>
             </div>
         </section>
     </>)

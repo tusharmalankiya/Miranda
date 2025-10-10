@@ -3,11 +3,14 @@ import secondImg from "./../../assets/images/2.png";
 import thirdImg from "./../../assets/images/3.png";
 import styles from "./AwardsSection.module.css";
 import Paragraph from "./../../components/ui/Paragraph";
+import FadeInOnScroll from "../../FadeInOnScroll";
 
 const AwardsSection = () => {
     return (<>
         <section className="container">
             <div className={styles.awards}>
+
+                <FadeInOnScroll>
                 <div className={styles.topAwardsRow}>
                     <div>
                         <h2>The</h2>
@@ -22,8 +25,11 @@ const AwardsSection = () => {
                     <img src={secondImg} alt="secondImg" />
                     </div>
                 </div>
+        </FadeInOnScroll>
                 <div className={styles.bottomAwardsRow}>
+
                     <div className={styles.leftAwardsBlock}>
+                    <FadeInOnScroll>
                         <div className={`${styles.firstRow}`}>
                             <div className="img-container">
 
@@ -31,6 +37,8 @@ const AwardsSection = () => {
                             </div>
                             <h2>Perfect</h2>
                         </div>
+                    </FadeInOnScroll>
+                    <FadeInOnScroll>
 
                         <div className={styles.secondRow}>
                             <div className={`${styles.Awardcard} ${styles.AwardcardType1}`}>
@@ -49,15 +57,19 @@ const AwardsSection = () => {
                                 <span className={styles.title}>awards</span>
                             </div>
                         </div>
+                    </FadeInOnScroll>
                     </div>
 
                     <div className={styles.rightAwardsBlock}>
+                        <FadeInOnScroll>
+
                         <span className={styles.mainTitle}>awwards</span>
                         <div className={`${styles.Awardcard} ${styles.AwardcardType2}`}>
                             <span className={styles.num}>8</span>
                             <span className={styles.phrase}>acclaimed</span>
                             <span className={styles.title}>mentions</span>
                         </div>
+                        </FadeInOnScroll>
                         <Paragraph SecondPara={`Over the past 5+ years, I've teamed up with high-profile clients and partners.`} />
                         {/* <p>Over the past 5+ years, I've teamed up with high-profile clients and partners.</p> */}
                     </div>

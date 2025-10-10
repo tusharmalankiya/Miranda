@@ -4,10 +4,13 @@ import workImg1 from "./../../assets/images/work/1.png";
 import workImg2 from "./../../assets/images/work/2.png";
 import Paragraph from "../../components/ui/Paragraph";
 import TitleCumTag from "../../components/ui/TitleCumTag";
+import FadeInOnScroll from "../../FadeInOnScroll";
 
 const WorkSection = () => {
     return (<>
         <section className="container">
+            <FadeInOnScroll>
+
             <div className={styles.workSection}>
                 <div className={`${styles.workCard} ${styles.br} ${styles.pr}`}>
                     <div className={`${styles.workCardImgContainer} img-container`}>
@@ -28,6 +31,7 @@ const WorkSection = () => {
                     />
                 </div>
             </div>
+            </FadeInOnScroll>
         </section>
     </>)
 

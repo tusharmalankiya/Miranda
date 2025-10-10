@@ -16,7 +16,7 @@
   padding: 0;
   display: flex;
   align-items: center;
-  animation: fadeIn 0.8s ease-out forwards;
+  animation: fadeIn 1s ease-out forwards;
 
 }
 
@@ -56,7 +56,7 @@ flex-direction: row;
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(20px); }
+  from { opacity: 0; transform: translateY(30px); }
   to { opacity: 1; transform: translateY(0); }
 }
 /* Extra small devices (portrait phones, <576px) */

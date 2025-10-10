@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "./HamburgerMenu.module.css";
+import FadeInOnScroll from "../../FadeInOnScroll";
 
 export default function HamburgerMenu() {
   const [isOpen, setIsOpen] = useState(false);
@@ -21,14 +22,17 @@ export default function HamburgerMenu() {
   return (<>
     <div className={styles.menuWrapper}>
       {/* Hamburger button */}
+      {/* <FadeInOnScroll> */}
       <button
         className={`${styles.hamburger} ${isOpen ? styles.active : ""}`}
         onClick={() => setIsOpen(!isOpen)}
         aria-label="Toggle menu"
       >
+
         <span className={`${styles.line} ${styles.line1}`}></span>
         <span className={`${styles.line} ${styles.line2}`}></span>
       </button>
+        {/* </FadeInOnScroll> */}
     </div>
 
     {/* Overlay Menu */}
@@ -51,30 +55,30 @@ export default function HamburgerMenu() {
         {/* <li>
           <div className={styles.menuItem}>
             <Link to="/" onClick={handleLinkClick} >Home</Link>
+            </div>
+            </li>
+            <li>
+          <div className={styles.menuItem}>
+          <Link to="/about" onClick={handleLinkClick}>About</Link>
           </div>
         </li>
         <li>
           <div className={styles.menuItem}>
-            <Link to="/about" onClick={handleLinkClick}>About</Link>
+          
+          <Link to="/work" onClick={handleLinkClick}>Work</Link>
+          </div>
+          </li>
+          <li>
+          <div className={styles.menuItem}>
+          
+          <Link to="/services" onClick={handleLinkClick}>Services</Link>
           </div>
         </li>
         <li>
-          <div className={styles.menuItem}>
-
-            <Link to="/work" onClick={handleLinkClick}>Work</Link>
-          </div>
-        </li>
-        <li>
-          <div className={styles.menuItem}>
-
-            <Link to="/services" onClick={handleLinkClick}>Services</Link>
-          </div>
-        </li>
-        <li>
-          <div className={styles.menuItem}>
+        <div className={styles.menuItem}>
             <Link to="/project-details" onClick={handleLinkClick}>Project-Details</Link>
           </div>
-        </li> */}
+          </li> */}
       </ul>
     </div>
   </>

@@ -26,6 +26,8 @@
   background-color: #000;
   transition: all 0.4s ease;
   border-radius: 2px;
+  position: relative;
+  z-index: 999;
 }
 
 /* Transform into "X" when active */
