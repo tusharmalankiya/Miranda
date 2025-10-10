@@ -5,7 +5,7 @@
 }
 
 .TopParaContainer {
-    display: flex;
+    /* display: flex; */
 }
 
 .initial {
@@ -17,9 +17,9 @@
     padding-bottom: 0px;
     font-family: var(--font-primary);
     font-weight: 600;
-    display: inline;
     height: 0.858em;
     height: fit-content;
+    float: left;
 }
 
 .initial span{
@@ -30,13 +30,14 @@
 
 
 .container p {
-    /* display: inline; */
+    display: inline;
     font-family: var(--font-secondary);
     font-weight: 300;
     font-size: 40px;
     color: var(--black);
     opacity: 0.8;
     letter-spacing: -0.03em;
+    justify-content: flex-start;
 }
 
 
@@ -47,6 +48,7 @@
 
     .container p {
                font-size: 24px;
+                line-height: 144%;
     }
 
     .initial {
