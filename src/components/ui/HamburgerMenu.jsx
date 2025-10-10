@@ -5,10 +5,20 @@ import styles from "./HamburgerMenu.module.css";
 export default function HamburgerMenu() {
   const [isOpen, setIsOpen] = useState(false);
 
+  const [hoveredIndex, setHoveredIndex] = useState(null);
+
+  const menuItems = [
+    { label: "Home", path: "/" },
+    { label: "About", path: "/about" },
+    { label: "Work", path: "/work" },
+    { label: "Services", path: "/services" },
+    { label: "Project-Details", path: "/project-details" },
+  ];
+
   // Close the menu after clicking a link
   const handleLinkClick = () => setIsOpen(false);
 
-  return (
+  return (<>
     <div className={styles.menuWrapper}>
       {/* Hamburger button */}
       <button
@@ -19,27 +29,54 @@ export default function HamburgerMenu() {
         <span className={`${styles.line} ${styles.line1}`}></span>
         <span className={`${styles.line} ${styles.line2}`}></span>
       </button>
-
-      {/* Overlay Menu */}
-      <div className={`${styles.menuOverlay} ${isOpen ? styles.open : ""}`}>
-        <ul>
-          <li>
-            <Link to="/" onClick={handleLinkClick}>Home</Link>
-          </li>
-          <li>
-            <Link to="/about" onClick={handleLinkClick}>About</Link>
-          </li>
-          <li>
-            <Link to="/work" onClick={handleLinkClick}>Work</Link>
-          </li>
-          <li>
-            <Link to="/services" onClick={handleLinkClick}>Services</Link>
-          </li>
-          <li>
-            <Link to="/project-details" onClick={handleLinkClick}>Project-Details</Link>
-          </li>
-        </ul>
-      </div>
     </div>
+
+    {/* Overlay Menu */}
+    <div className={`${styles.menuOverlay} ${isOpen ? styles.open : ""}`}>
+      <ul>
+      {menuItems.map((item, index) => (
+        <li key={index}>
+          <div
+            className={`${styles.menuItem} ${hoveredIndex !== null && hoveredIndex !== index ? styles.otherHovered : ""
+              }`}
+            onMouseEnter={() => setHoveredIndex(index)}
+            onMouseLeave={() => setHoveredIndex(null)}
+          >
+            <Link to={item.path} onClick={handleLinkClick}>
+              {item.label}
+            </Link>
+          </div>
+        </li>
+      ))}
+        {/* <li>
+          <div className={styles.menuItem}>
+            <Link to="/" onClick={handleLinkClick} >Home</Link>
+          </div>
+        </li>
+        <li>
+          <div className={styles.menuItem}>
+            <Link to="/about" onClick={handleLinkClick}>About</Link>
+          </div>
+        </li>
+        <li>
+          <div className={styles.menuItem}>
+
+            <Link to="/work" onClick={handleLinkClick}>Work</Link>
+          </div>
+        </li>
+        <li>
+          <div className={styles.menuItem}>
+
+            <Link to="/services" onClick={handleLinkClick}>Services</Link>
+          </div>
+        </li>
+        <li>
+          <div className={styles.menuItem}>
+            <Link to="/project-details" onClick={handleLinkClick}>Project-Details</Link>
+          </div>
+        </li> */}
+      </ul>
+    </div>
+  </>
   );
 }

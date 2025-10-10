@@ -71,16 +71,63 @@
 }
 
 .menuOverlay ul li a {
-    color: #fff;
-    text-decoration: none;
-    transition: color 0.3s ease;
-    font-family: var(--font-primary);
-    font-size: 5rem;
-    text-transform: uppercase;
+  color: var(--bg-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-family: var(--font-primary);
+  font-size: 5rem;
+  text-transform: uppercase;
+  position: relative;
+}
+
+
+.menuItem {
+  /* position: relative;
+  top: 0.1em; */
+  z-index: 22;
+  width: fit-content;
+  margin: auto;
+  transition: transform 1s ease-in-out;
 
 }
 
 .menuOverlay ul li a:hover {
-  color: #ccc;
+  color: var(--bg-color);
+
 }
 
+.menuItem>a {
+  position: relative;
+  z-index: 1;
+  top: 0.1em;
+
+}
+
+/* .otherHovered::before{
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 0;
+  bottom:0;
+  left:0;
+  transition: height 1s ease-in-out;
+  background: var(--bg-color);
+  z-index: -1;
+} */
+
+
+/* .otherHovered::before{
+  height: 100%;
+} */
+
+.otherHovered {
+  transform: scale(0.90);
+  opacity: 0.6;
+  transition: transform 0.5s ease-in-out;
+}
+
+.menuItem:hover {
+  transform: scale(2);
+  opacity: 1;
+  transition: transform 0.5s ease-in-out;
+}
