@@ -16,8 +16,8 @@ const Header = () => {
                     </FadeInOnScroll>
                     <FadeInOnScroll>
 
-                    <Link to="/" >
-                        <img src={logo} alt="logo" />
+                    <Link to="/"  >
+                        <img className={styles.mainLogo} src={logo} alt="logo" />
                     </Link>
                     </FadeInOnScroll>
                     <div className={styles.menuLogoContainer}>
