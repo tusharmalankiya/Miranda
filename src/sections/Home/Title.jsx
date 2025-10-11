@@ -7,7 +7,7 @@ const Title = () => {
         <section className="container">
                 <FadeInOnScroll>
             <div className={styles.titleContainer}>
-                <h1>Miranda</h1>
+                <h1>Mirando</h1>
 
             </div>
                 </FadeInOnScroll>
