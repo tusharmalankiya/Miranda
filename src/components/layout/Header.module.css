@@ -7,10 +7,9 @@
   top:0;
   z-index:999;
   background: var(--bg-color);
-  /* background: grey; */
   padding: 0 var(--x-margin);
-  padding-bottom: var(--y-margin);
-  padding-top: var(--y-margin);
+  margin-bottom: var(--y-margin);
+  margin-top: var(--y-margin);
   overflow-y: auto;
 }
 .header {
@@ -41,10 +40,6 @@ flex-direction: row;
   height: 20px;
   align-items: center;
   font-weight: 200;
-  /* overflow: hidden; */
-  /* position: relative; */
-
-
   
 }
 .menuLogoContainer > span {
