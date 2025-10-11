@@ -18,7 +18,7 @@ const Gallery = () => {
       <Swiper
         slidesPerView="auto"        // auto width per slide
         centeredSlides={true}       // center the active slide
-        // loop={true} 
+        loop={true} 
         initialSlide={1}                 // infinite loop
         spaceBetween={10}           // space between slides
         className={styles.customSwiper}
