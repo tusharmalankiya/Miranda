@@ -18,10 +18,10 @@ const Title = () => {
       gsap.from(split.chars, {
         // <- selector text, scoped to this component!
         opacity: 0,
-        y: 100,
+        y: 300,
         ease: "back",
         duration: 1,
-        stagger: 0.1
+        stagger: 0.2
       });
     },{scope: container
     })
