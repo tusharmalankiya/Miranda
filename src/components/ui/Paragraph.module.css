@@ -36,7 +36,7 @@
     font-size: 40px;
     color: var(--black);
     opacity: 0.8;
-    letter-spacing: -0.03em;
+    /* letter-spacing: -0.03em; */
     justify-content: flex-start;
 }
 
@@ -126,7 +126,7 @@
 /* XXL devices (very large screens, ≥1400px) */
 @media (min-width: 1400px) and (max-width: 1919.98px) {
     .container p {
-        font-size: 28px;
+        font-size: 36px;
     }
 
 }
