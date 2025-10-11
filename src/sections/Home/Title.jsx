@@ -1,12 +1,35 @@
 
 import FadeInOnScroll from "../../FadeInOnScroll";
+import { gsap } from "gsap";
+
 import styles from "./Title.module.css";
+import { useGSAP } from "@gsap/react";
+import { useRef } from "react";
+
+gsap.registerPlugin(useGSAP);
+
 
 const Title = () => {
+    const container = useRef();
+    useGSAP(()=>{
+
+         let split = SplitText.create("h1", { type: "chars" });
+
+      gsap.from(split.chars, {
+        // <- selector text, scoped to this component!
+        opacity: 0,
+        y: 100,
+        ease: "back",
+        duration: 1,
+        stagger: 0.1
+      });
+    },{scope: container
+    })
+
     return (<>
         <section className="container">
                 <FadeInOnScroll>
-            <div className={styles.titleContainer}>
+            <div ref={container} className={styles.titleContainer}>
                 <h1>Miranda</h1>
 
             </div>
