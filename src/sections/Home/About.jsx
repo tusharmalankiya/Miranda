@@ -16,7 +16,7 @@ const About = () => {
                     <div className={styles.aboutLeft}>
 
                         <h2>Interactive artist!</h2>
-                        <div className="img-container">
+                        <div className={`${styles.leftImg} img-container`}>
                             <img src={aboutLeft} alt="about-left" />
                         </div>
                         <Paragraph firstLetter={`A`}
@@ -30,7 +30,8 @@ const About = () => {
 
                         <div>
 
-                            <div className="img-container">
+                            <div className={`${styles.middleImg} img-container`}>
+                                
                                 <img src={aboutMiddle} alt="" />
                             </div>
                             <TitleCumTag title={`aRGOR-haereus`} tag={`Latest`} />
@@ -47,7 +48,7 @@ const About = () => {
                 <div className={styles.aboutRight}>
                     <FadeInOnScroll>
 
-                    <div className="img-container">
+                    <div className={`${styles.rightImg} img-container`}>
                         <img src={aboutRight} alt="" />
                     </div>
                     </FadeInOnScroll>

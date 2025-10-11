@@ -67,6 +67,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: 25%;
 }
 
 .contentContainer{
@@ -157,6 +158,11 @@
         width: 100%;
         height: 100%;
     }
+
+    .cardImgContainer img {
+    object-position: 40%;
+}
+
     
 
     .cardContainer .contentContainer .top h3 {
