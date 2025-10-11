@@ -4,6 +4,7 @@ import thirdImg from "./../../assets/images/3.png";
 import styles from "./AwardsSection.module.css";
 import Paragraph from "./../../components/ui/Paragraph";
 import FadeInOnScroll from "../../FadeInOnScroll";
+import CountUp from "react-countup";
 
 const AwardsSection = () => {
     return (<>
@@ -40,17 +41,23 @@ const AwardsSection = () => {
 
                             <div className={styles.secondRow}>
                                 <div className={`${styles.Awardcard} ${styles.AwardcardType1}`}>
-                                    <span className={styles.num}>9</span>
+                                    <span className={styles.num}>
+                                        <CountUp start={0} end={9} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true}  />
+                                        </span>
                                     <span className={styles.phrase}>site of the day</span>
                                     <span className={styles.title}>awards</span>
                                 </div>
                                 <div className={`${styles.Awardcard} ${styles.AwardcardType2}`}>
-                                    <span className={styles.num}>1</span>
+                                    <span className={styles.num}>
+                                        <CountUp start={0} end={1} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true}  />
+                                    </span>
                                     <span className={styles.phrase}>site of the month</span>
                                     <span className={styles.title}>winners</span>
                                 </div>
                                 <div className={`${styles.Awardcard} ${styles.AwardcardType1}`}>
-                                    <span className={styles.num}>6</span>
+                                    <span className={styles.num}>
+                                        <CountUp start={0} end={6} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true}  />
+                                    </span>
                                     <span className={styles.phrase}>fwa of the day</span>
                                     <span className={styles.title}>awards</span>
                                 </div>
@@ -63,7 +70,9 @@ const AwardsSection = () => {
 
                             <span className={styles.mainTitle}>awwards</span>
                             <div className={`${styles.Awardcard} ${styles.AwardcardType2}`}>
-                                <span className={styles.num}>8</span>
+                                <span className={styles.num}>
+                                    <CountUp start={0} end={8} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true}  />
+                                </span>
                                 <span className={styles.phrase}>acclaimed</span>
                                 <span className={styles.title}>mentions</span>
                             </div>

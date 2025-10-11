@@ -1,4 +1,5 @@
 // import MainTitle from "../../components/ui/MainTitle";
+import CountUp from "react-countup";
 import FadeInOnScroll from "../../FadeInOnScroll";
 import styles from "./Clients.module.css";
 
@@ -13,7 +14,7 @@ const Clients = () => {
                             <h2 className={styles.mainTitle}>
                                 Clients & Partners
                             </h2>
-                            <span className={`${styles.mainTitle} ${styles.num}`}>(06)</span>
+                            <span className={`${styles.mainTitle} ${styles.num}`}>(0<CountUp start={0} end={6} duration={3} enableScrollSpy={true} scrollSpyOnce={true}  />)</span>
                         </div>
                 </FadeInOnScroll>
                     </div>
@@ -22,15 +23,21 @@ const Clients = () => {
 
                 <div className={styles.cardsContainer}>
                     <div className={styles.cardContainer}>
-                        <h3>1</h3>
+                        <h3>
+                            <CountUp start={0} end={1} duration={2} enableScrollSpy={true} scrollSpyOnce={true}  />
+                        </h3>
                         <h4>Prada</h4>
                     </div>
                     <div className={styles.cardContainer}>
-                        <h3>2</h3>
+                        <h3>
+                            <CountUp start={0} end={2} duration={2} enableScrollSpy={true} scrollSpyOnce={true}  />
+                        </h3>
                         <h4>Awwwards</h4>
                     </div>
                     <div className={styles.cardContainer}>
-                        <h3>3</h3>
+                        <h3>
+                            <CountUp start={0} end={3} duration={2} enableScrollSpy={true} scrollSpyOnce={true}  />
+                        </h3>
                         <h4>AKQA</h4>
                     </div>
                     <div className={styles.cardContainer}>

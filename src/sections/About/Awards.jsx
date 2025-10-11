@@ -17,7 +17,7 @@ const Awards = () => {
         <section className="container">
             <FadeInOnScroll>
 
-                <MainTitle mainTitleName="selected work" mainTitleImg={mainTitleImg} titleSpan="(06)" />
+                <MainTitle mainTitleName="selected work" mainTitleImg={mainTitleImg} titleSpan={6} />
             </FadeInOnScroll>
 
 

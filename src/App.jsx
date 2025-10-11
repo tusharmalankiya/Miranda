@@ -9,6 +9,7 @@ import Services from './pages/Services';
 import ProjectDetails from './pages/ProjectDetails';
 import Lenis from 'lenis';
 import { useEffect } from 'react';
+import ScrollToTop from './ScrollToTop';
 
 function App() {
    useEffect(() => {
@@ -33,6 +34,7 @@ function App() {
   return (
     <>
       <BrowserRouter>
+      <ScrollToTop />
         <Header />
         <Routes>
           <Route path='/' element={<Home />} />

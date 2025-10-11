@@ -8,7 +8,7 @@ import FadeInOnScroll from '../../FadeInOnScroll';
 const Header = () => {
     return (
         <>
-            <header className='container'>
+            <header className={styles.container}>
                 <div className={styles.header}>
                     <FadeInOnScroll>
 

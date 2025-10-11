@@ -14,7 +14,7 @@ const CategoriesSection = () => {
             <FadeInOnScroll>
 
             <div className={styles.mainTitleContainer}>
-            <MainTitle mainTitleName="Featured Work" mainTitleImg={mainTitleImg} titleSpan="(06)" />
+            <MainTitle mainTitleName="Featured Work" mainTitleImg={mainTitleImg} titleSpan={16} />
             </div>
             </FadeInOnScroll>
             <div className={styles.container}>
