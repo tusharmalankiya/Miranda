@@ -65,9 +65,8 @@ const AwardsSection = () => {
                         </FadeInOnScroll>
                     </div>
 
-                    <div className={styles.rightAwardsBlock}>
                         <FadeInOnScroll>
-
+                    <div className={styles.rightAwardsBlock}>
                             <span className={styles.mainTitle}>awwards</span>
                             <div className={`${styles.Awardcard} ${styles.AwardcardType2}`}>
                                 <span className={styles.num}>
@@ -76,10 +75,10 @@ const AwardsSection = () => {
                                 <span className={styles.phrase}>acclaimed</span>
                                 <span className={styles.title}>mentions</span>
                             </div>
-                        </FadeInOnScroll>
                         <Paragraph SecondPara={`Over the past 5+ years, I've teamed up with high-profile clients and partners.`} />
                         {/* <p>Over the past 5+ years, I've teamed up with high-profile clients and partners.</p> */}
                     </div>
+                        </FadeInOnScroll>
                 </div>
             </div>
         </section>
