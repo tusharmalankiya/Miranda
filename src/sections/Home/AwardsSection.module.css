@@ -71,7 +71,8 @@
     display: grid;
     grid-template-columns: 74% 25%;
     /* border: 1px solid red; */
-    overflow: auto;
+    overflow: hidden;
+    width: 100%;
     gap: 1%;
 }
 
