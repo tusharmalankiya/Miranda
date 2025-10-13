@@ -14,7 +14,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 3px;
+  /* gap: 3px; */
   padding: 0;
   z-index: 300;
 }
@@ -28,11 +28,12 @@
   border-radius: 2px;
   position: relative;
   z-index: 999;
+  margin: 2px 0;
 }
 
 /* Transform into "X" when active */
 .active .line1 {
-  transform: rotate(45deg) translate(-0.1vw, -0.1vw);
+  transform: rotate(45deg) translate(-2px, -2px);
   background-color: #fff;
 }
 
@@ -132,4 +133,12 @@
   transform: scale(2);
   opacity: 1;
   transition: transform 0.5s ease-in-out;
+}
+
+
+@media (max-width: 992px){
+  .line{
+    height: 1.5px;
+    margin: 1.5px 0;
+  }
 }
