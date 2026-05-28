@@ -4,42 +4,42 @@
 
 @font-face {
   font-family: "PPEditorialNew";
-  src: url("./assets/fonts/editorial-new/PPEditorialNew-Regular.otf") format("opentype");
+  src: url("/fonts/editorial-new/PPEditorialNew-Regular.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: "PPEditorialNew";
-  src: url("./assets/fonts/editorial-new/PPEditorialNew-Italic.otf") format("opentype");
+  src: url("/fonts/editorial-new/PPEditorialNew-Italic.otf") format("opentype");
   font-weight: 400;
   font-style: italic;
 }
 
 @font-face {
   font-family: "PPEditorialNew";
-  src: url("./assets/fonts/editorial-new/PPEditorialNew-Ultralight.otf") format("opentype");
+  src: url("/fonts/editorial-new/PPEditorialNew-Ultralight.otf") format("opentype");
   font-weight: 200;
   font-style: normal;
 }
 
 @font-face {
   font-family: "PPEditorialNew";
-  src: url("./assets/fonts/editorial-new/PPEditorialNew-UltralightItalic.otf") format("opentype");
+  src: url("/fonts/editorial-new/PPEditorialNew-UltralightItalic.otf") format("opentype");
   font-weight: 200;
   font-style: italic;
 }
 
 @font-face {
   font-family: "PPEditorialNew";
-  src: url("./assets/fonts/editorial-new/PPEditorialNew-Ultrabold.otf") format("opentype");
+  src: url("/fonts/editorial-new/PPEditorialNew-Ultrabold.otf") format("opentype");
   font-weight: 800;
   font-style: normal;
 }
 
 @font-face {
   font-family: "PPEditorialNew";
-  src: url("./assets/fonts/editorial-new/PPEditorialNew-UltraboldItalic.otf") format("opentype");
+  src: url("/fonts/editorial-new/PPEditorialNew-UltraboldItalic.otf") format("opentype");
   font-weight: 800;
   font-style: italic;
 }
@@ -54,13 +54,13 @@
 /* Thin */
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-ThinLC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ThinLC.ttf") format("truetype");
   font-weight: 100;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-ThinLCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ThinLCItalic.ttf") format("truetype");
   font-weight: 100;
   font-style: italic;
 }
@@ -68,13 +68,13 @@
 /* ExtraLight */
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-ExtraLightLC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ExtraLightLC.ttf") format("truetype");
   font-weight: 200;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-ExtraLightLCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ExtraLightLCItalic.ttf") format("truetype");
   font-weight: 200;
   font-style: italic;
 }
@@ -82,13 +82,13 @@
 /* Light */
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-LightLC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-LightLC.ttf") format("truetype");
   font-weight: 300;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-LightLCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-LightLCItalic.ttf") format("truetype");
   font-weight: 300;
   font-style: italic;
 }
@@ -96,13 +96,13 @@
 /* Regular */
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-LC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-LC.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-LCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-LCItalic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
 }
@@ -110,13 +110,13 @@
 /* Medium */
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-MediumLC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-MediumLC.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-MediumLCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-MediumLCItalic.ttf") format("truetype");
   font-weight: 500;
   font-style: italic;
 }
@@ -124,7 +124,7 @@
 
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-SemiBoldLCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-SemiBoldLCItalic.ttf") format("truetype");
   font-weight: 600;
   font-style: italic;
 }
@@ -132,13 +132,13 @@
 /* Bold */
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-BoldLC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-BoldLC.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-BoldLCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-BoldLCItalic.ttf") format("truetype");
   font-weight: 700;
   font-style: italic;
 }
@@ -146,13 +146,13 @@
 /* ExtraBold */
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-ExtraBoldLC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ExtraBoldLC.ttf") format("truetype");
   font-weight: 800;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-ExtraBoldLCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ExtraBoldLCItalic.ttf") format("truetype");
   font-weight: 800;
   font-style: italic;
 }
@@ -160,13 +160,13 @@
 /* Black */
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-BlackLC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-BlackLC.ttf") format("truetype");
   font-weight: 900;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder LC";
-  src: url("./assets/fonts/thunder/Thunder-BlackLCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-BlackLCItalic.ttf") format("truetype");
   font-weight: 900;
   font-style: italic;
 }
@@ -178,13 +178,13 @@
 /* Thin */
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-ThinHC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ThinHC.ttf") format("truetype");
   font-weight: 100;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-ThinHCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ThinHCItalic.ttf") format("truetype");
   font-weight: 100;
   font-style: italic;
 }
@@ -192,13 +192,13 @@
 /* ExtraLight */
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-ExtraLightHC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ExtraLightHC.ttf") format("truetype");
   font-weight: 200;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-ExtraLightHCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ExtraLightHCItalic.ttf") format("truetype");
   font-weight: 200;
   font-style: italic;
 }
@@ -206,13 +206,13 @@
 /* Light */
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-LightHC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-LightHC.ttf") format("truetype");
   font-weight: 300;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-LightHCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-LightHCItalic.ttf") format("truetype");
   font-weight: 300;
   font-style: italic;
 }
@@ -220,13 +220,13 @@
 /* Regular */
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-HC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-HC.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-HCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-HCItalic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
 }
@@ -234,13 +234,13 @@
 /* Medium */
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-MediumHC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-MediumHC.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-MediumHCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-MediumHCItalic.ttf") format("truetype");
   font-weight: 500;
   font-style: italic;
 }
@@ -248,13 +248,13 @@
 /* SemiBold */
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-SemiBoldHC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-SemiBoldHC.ttf") format("truetype");
   font-weight: 600;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-SemiBoldHCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-SemiBoldHCItalic.ttf") format("truetype");
   font-weight: 600;
   font-style: italic;
 }
@@ -262,13 +262,13 @@
 /* Bold */
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-BoldHC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-BoldHC.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-BoldHCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-BoldHCItalic.ttf") format("truetype");
   font-weight: 700;
   font-style: italic;
 }
@@ -276,13 +276,13 @@
 /* ExtraBold */
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-ExtraBoldHC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ExtraBoldHC.ttf") format("truetype");
   font-weight: 800;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-ExtraBoldHCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-ExtraBoldHCItalic.ttf") format("truetype");
   font-weight: 800;
   font-style: italic;
 }
@@ -290,13 +290,13 @@
 /* Black */
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-BlackHC.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-BlackHC.ttf") format("truetype");
   font-weight: 900;
   font-style: normal;
 }
 @font-face {
   font-family: "Thunder HC";
-  src: url("./assets/fonts/thunder/Thunder-BlackHCItalic.ttf") format("truetype");
+  src: url("/fonts/thunder/Thunder-BlackHCItalic.ttf") format("truetype");
   font-weight: 900;
   font-style: italic;
 }
@@ -308,7 +308,7 @@
 
 @font-face {
   font-family: "Canopee";
-  src: url("./assets/fonts/Canopee-Regular.otf") format("opentype");
+  src: url("/fonts/Canopee-Regular.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
 }
@@ -316,7 +316,7 @@
 /* SemiBold */
 @font-face {
   font-family: "ThunderMain";
-  src: url("./assets/fonts/thunder/Thunder-SemiBoldLC.otf") format("woff2");
+  src: url("/fonts/thunder/Thunder-SemiBoldLC.otf") format("opentype");
   font-weight: 600;
   font-style: normal;
 }

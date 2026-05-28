@@ -8,11 +8,21 @@ import Work from './pages/Work';
 import Services from './pages/Services';
 import ProjectDetails from './pages/ProjectDetails';
 import Lenis from 'lenis';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import ScrollToTop from './ScrollToTop';
 
 function App() {
-   useEffect(() => {
+  const [fontsReady, setFontsReady] = useState(false);
+
+  useEffect(() => {
+    document.fonts.ready.then(() => {
+      setFontsReady(true);
+    });
+  }, []);
+
+
+
+  useEffect(() => {
     const lenis = new Lenis({
       smooth: true,
       lerp: 0.1,
@@ -31,10 +41,12 @@ function App() {
     };
   }, []);
 
+  if (!fontsReady) return null;
+
   return (
     <>
       <BrowserRouter>
-      <ScrollToTop />
+        <ScrollToTop />
         <Header />
         <Routes>
           <Route path='/' element={<Home />} />
