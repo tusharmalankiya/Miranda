@@ -13,29 +13,39 @@ gsap.registerPlugin(useGSAP, SplitText);
 
 const Title = () => {
     const container = useRef();
-    useGSAP(()=>{
 
-         let split = SplitText.create("h1", { type: "chars" });
+    useGSAP(() => {
+        if (!document.fonts?.status) return;
 
-      gsap.from(split.chars, {
-        // <- selector text, scoped to this component!
-        opacity: 0,
-        y: 300,
-        ease: "back",
-        duration: 1,
-        stagger: 0.2
-      });
-    },{scope: container
+        const run = async () => {
+            await document.fonts.ready;
+
+            let split = SplitText.create("h1", { type: "chars" });
+
+            gsap.from(split.chars, {
+                // <- selector text, scoped to this component!
+                opacity: 0,
+                y: 300,
+                ease: "back",
+                duration: 1,
+                stagger: 0.2
+            });
+        }
+
+        run();
+
+    }, {
+        scope: container
     })
 
     return (<>
         <section className="container">
-                <FadeInOnScroll>
-            <div ref={container} className={styles.titleContainer}>
-                <h1>Miranda</h1>
+            <FadeInOnScroll>
+                <div ref={container} className={styles.titleContainer}>
+                    <h1>Miranda</h1>
 
-            </div>
-                </FadeInOnScroll>
+                </div>
+            </FadeInOnScroll>
         </section>
     </>)
 }

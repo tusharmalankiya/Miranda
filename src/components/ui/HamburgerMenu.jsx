@@ -1,12 +1,22 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "./HamburgerMenu.module.css";
 import FadeInOnScroll from "../../FadeInOnScroll";
+import { useLenis } from "../../hooks/useLenis";
 
 export default function HamburgerMenu() {
   const [isOpen, setIsOpen] = useState(false);
+  const {stop, start} = useLenis();
 
   const [hoveredIndex, setHoveredIndex] = useState(null);
+  
+  useEffect(()=>{
+    if(isOpen){
+      stop();
+    }else{
+      start();
+    }
+  }, [isOpen, start, stop])
 
   const menuItems = [
     { label: "Home", path: "/" },
