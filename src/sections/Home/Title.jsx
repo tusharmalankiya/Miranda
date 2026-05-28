@@ -2,11 +2,13 @@
 import FadeInOnScroll from "../../FadeInOnScroll";
 import { gsap } from "gsap";
 
+import { SplitText } from "gsap/SplitText";
+
 import styles from "./Title.module.css";
 import { useGSAP } from "@gsap/react";
 import { useRef } from "react";
 
-gsap.registerPlugin(useGSAP);
+gsap.registerPlugin(useGSAP, SplitText);
 
 
 const Title = () => {
