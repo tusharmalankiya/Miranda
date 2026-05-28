@@ -1,0 +1,97 @@
+/* MAIN */
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-BlackItalic.woff2') format('woff2');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-BoldItalic.woff2') format('woff2');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-Xbold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-XboldItalic.woff2') format('woff2');
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-MediumItalic.woff2') format('woff2');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-RegularItalic.woff2') format('woff2');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-Semibold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Domain Display';
+    src: url('/fonts/Domain-desplay/DomaineDispCd-SemiboldItalic.woff2') format('woff2');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+

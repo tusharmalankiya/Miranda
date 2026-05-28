@@ -1,5 +1,9 @@
-@import "./fonts.css";
-@import "./domain-fonts.css";
+/* @import "./fonts.css"; */
+@import "./font-styles/domain-fonts.css";
+@import "./font-styles/pp-editorial-fonts.css";
+@import "./font-styles/thunder-lc-fonts.css";
+@import "./font-styles/thunder-hc-fonts.css";
+@import "./font-styles/canopee-regular.css";
 
 * {
   margin: 0;

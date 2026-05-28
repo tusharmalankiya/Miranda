@@ -1,0 +1,150 @@
+/* ------------------- */
+/* Thunder (Primary Font) */
+/* ------------------- */
+/* ------------------- */
+/* Thunder LC (Low Contrast) */
+/* ------------------- */
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-BlackLC.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-BlackLCItalic.woff2') format('woff2');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-BoldLC.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-BoldLCItalic.woff2') format('woff2');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-ExtraBoldLC.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-ExtraBoldLCItalic.woff2') format('woff2');
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-ExtraLightLC.woff2') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-ExtraLightLCItalic.woff2') format('woff2');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-LC.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-LCItalic.woff2') format('woff2');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-LightLC.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-LightLCItalic.woff2') format('woff2');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-MediumLC.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-MediumLCItalic.woff2') format('woff2');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'ThunderMain';
+    src: url('/fonts/thunder-lc/Thunder-SemiBoldLC.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'ThunderMain';
+    src: url('/fonts/thunder-lc/Thunder-SemiBoldLCItalic.woff2') format('woff2');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-ThinLC.woff2') format('woff2');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Thunder LC';
+    src: url('/fonts/thunder-lc/Thunder-ThinLCItalic.woff2') format('woff2');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
