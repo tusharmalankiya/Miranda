@@ -15,17 +15,21 @@ const Title = () => {
     const container = useRef();
 
     useGSAP(() => {
-        if (!document.fonts?.status) return;
 
+        gsap.set("h1", {opacity: 0});
+        
+        if (!document.fonts?.status) return;
+        
         const run = async () => {
             await document.fonts.ready;
-
+            
+            gsap.set("h1", {opacity: 1});
             let split = SplitText.create("h1", { type: "chars" });
 
-            gsap.from(split.chars, {
+            gsap.fromTo(split.chars, { opacity: 0, y: 300 }, {
                 // <- selector text, scoped to this component!
-                opacity: 0,
-                y: 300,
+                opacity: 1,
+                y: 0,
                 ease: "back",
                 duration: 1,
                 stagger: 0.2
