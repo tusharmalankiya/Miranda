@@ -7,7 +7,6 @@ import card5Img from "./../../assets/images/work/card5.png";
 import card6Img from "./../../assets/images/work/card6.png";
 import card7Img from "./../../assets/images/work/card7.png";
 import card8Img from "./../../assets/images/work/card8.png";
-import FadeInOnScroll from "../../FadeInOnScroll";
 
 const CardsSection = () => {
     return (<>
@@ -77,9 +76,7 @@ export default CardsSection;
 
 const Card = ({ cardImage, cardNum, cardTitle, cardHeading, cardContent }) => {
     return (<>
-    <FadeInOnScroll>
-
-        <div className={styles.cardContainer}>
+        <div data-fade-in className={styles.cardContainer}>
             <div className={`${styles.cardImgContainer} img-container`}>
                 <img src={cardImage} alt="card image" />
             </div>
@@ -95,6 +92,5 @@ const Card = ({ cardImage, cardNum, cardTitle, cardHeading, cardContent }) => {
                 {/* </div> */}
             </div>
         </div>
-    </FadeInOnScroll>
     </>)
 }

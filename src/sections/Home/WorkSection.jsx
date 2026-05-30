@@ -4,16 +4,18 @@ import workImg1 from "./../../assets/images/work/1.png";
 import workImg2 from "./../../assets/images/work/2.png";
 import Paragraph from "../../components/ui/Paragraph";
 import TitleCumTag from "../../components/ui/TitleCumTag";
-import FadeInOnScroll from "../../FadeInOnScroll";
+import { useRef } from "react";
+import { useFadeInAnimation } from "../../hooks/useFadeInAnimation";
 
 const WorkSection = () => {
-    return (<>
-        <section className="container">
-            <FadeInOnScroll>
+    const container = useRef(null);
+    useFadeInAnimation(container);
 
+    return (<>
+        <section ref={container} className="container">
             <div className={styles.workSection}>
                 <div className={`${styles.workCard} ${styles.br} ${styles.pr}`}>
-                    <div className={`${styles.workCardImgContainer} img-container`}>
+                    <div data-fade-in className={`${styles.workCardImgContainer} img-container`}>
                         <img src={workImg1} alt="" />
                     </div>
                     <TitleCumTag title={`aRGOR-haereus`} tag={`Latest`} />
@@ -22,7 +24,7 @@ const WorkSection = () => {
                     />
                 </div>
                 <div className={`${styles.workCard} ${styles.pl}`}>
-                    <div className={`${styles.workCardImgContainer} img-container`}>
+                    <div data-fade-in className={`${styles.workCardImgContainer} img-container`}>
                         <img src={workImg2} alt="" />
                     </div>
                     <TitleCumTag title={`Books Of Eye`} />
@@ -31,7 +33,6 @@ const WorkSection = () => {
                     />
                 </div>
             </div>
-            </FadeInOnScroll>
         </section>
     </>)
 

@@ -1,19 +1,18 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "./HamburgerMenu.module.css";
-import FadeInOnScroll from "../../FadeInOnScroll";
 import { useLenis } from "../../hooks/useLenis";
 
 export default function HamburgerMenu() {
   const [isOpen, setIsOpen] = useState(false);
-  const {stop, start} = useLenis();
+  const { stop, start } = useLenis();
 
   const [hoveredIndex, setHoveredIndex] = useState(null);
-  
-  useEffect(()=>{
-    if(isOpen){
+
+  useEffect(() => {
+    if (isOpen) {
       stop();
-    }else{
+    } else {
       start();
     }
   }, [isOpen, start, stop])
@@ -32,7 +31,7 @@ export default function HamburgerMenu() {
   return (<>
     <div className={styles.menuWrapper}>
       {/* Hamburger button */}
-      {/* <FadeInOnScroll> */}
+
       <button
         className={`${styles.hamburger} ${isOpen ? styles.active : ""}`}
         onClick={() => setIsOpen(!isOpen)}
@@ -42,26 +41,26 @@ export default function HamburgerMenu() {
         <span className={`${styles.line} ${styles.line1}`}></span>
         <span className={`${styles.line} ${styles.line2}`}></span>
       </button>
-        {/* </FadeInOnScroll> */}
+
     </div>
 
     {/* Overlay Menu */}
     <div className={`${styles.menuOverlay} ${isOpen ? styles.open : ""}`}>
       <ul>
-      {menuItems.map((item, index) => (
-        <li key={index}>
-          <div
-            className={`${styles.menuItem} ${hoveredIndex !== null && hoveredIndex !== index ? styles.otherHovered : ""
-              }`}
-            onMouseEnter={() => setHoveredIndex(index)}
-            onMouseLeave={() => setHoveredIndex(null)}
-          >
-            <Link to={item.path} onClick={handleLinkClick}>
-              {item.label}
-            </Link>
-          </div>
-        </li>
-      ))}
+        {menuItems.map((item, index) => (
+          <li key={index}>
+            <div
+              className={`${styles.menuItem} ${hoveredIndex !== null && hoveredIndex !== index ? styles.otherHovered : ""
+                }`}
+              onMouseEnter={() => setHoveredIndex(index)}
+              onMouseLeave={() => setHoveredIndex(null)}
+            >
+              <Link to={item.path} onClick={handleLinkClick}>
+                {item.label}
+              </Link>
+            </div>
+          </li>
+        ))}
         {/* <li>
           <div className={styles.menuItem}>
             <Link to="/" onClick={handleLinkClick} >Home</Link>

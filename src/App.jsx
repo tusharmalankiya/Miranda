@@ -9,6 +9,7 @@ import Services from './pages/Services';
 import ProjectDetails from './pages/ProjectDetails';
 import { useEffect, useState } from 'react';
 import ScrollToTop from './ScrollToTop';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 function App() {
   const [fontsReady, setFontsReady] = useState(false);
@@ -19,7 +20,15 @@ function App() {
     });
   }, []);
 
+  // useEffect(()=>{
 
+    let resizeTimeout;
+    new ResizeObserver(() => {
+      clearTimeout(resizeTimeout);
+      resizeTimeout = setTimeout(() => ScrollTrigger.refresh(), 150);
+    }).observe(document.body);
+  // }, [])
+    
   if (!fontsReady) return null;
 
   return (

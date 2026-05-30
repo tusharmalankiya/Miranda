@@ -4,20 +4,16 @@ import trophyImg from "./../../assets/images/services/trophy.png";
 import xIcon from "./../../assets/images/services/x.svg";
 import openedIcon from "./../../assets/images/aboutPage/openedIcon.png";
 import { useEffect, useRef, useState } from "react";
-import FadeInOnScroll from "../../FadeInOnScroll";
 
 const ServicesSection = () => {
     return (<>
         <section className="container">
             <div className={styles.servicesContainer}>
                 <aside>
-                    <FadeInOnScroll>
-
-                    <div className={`${styles.servicesImgContainer} img-container`}>
+                    <div data-fade-in className={`${styles.servicesImgContainer} img-container`}>
                         <img src={trophyImg} alt="img" />
                     </div>
-                    </FadeInOnScroll>
-                    <div className={styles.title}>
+                    <div data-fade-in className={styles.title}>
 
                         <img src={xIcon} alt="cross 1" />
                         <h3>Selected Services</h3>
@@ -75,8 +71,7 @@ const ServiceCard = ({ num, heading, content, status = false }) => {
 
     return (<>
 
-        <div className={styles.cardContainer}>
-    <FadeInOnScroll>
+        <div data-fade-in className={styles.cardContainer}>
             <div className={styles.cardHeadingContainer} onClick={() => setIsOpen((prev) => !prev)}>
                 <span className={styles.num}>{num}</span>
                 <div className={styles.cardHeading}>
@@ -94,10 +89,9 @@ const ServiceCard = ({ num, heading, content, status = false }) => {
                     opacity: isOpen ? 1 : 0,
                     paddingBottom: isOpen ? "1vw" : "0",
                 }}
-                >
+            >
                 <p>{content}</p>
             </div>
-                </FadeInOnScroll>
         </div>
 
     </>)

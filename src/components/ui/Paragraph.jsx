@@ -1,21 +1,22 @@
-import FadeInOnScroll from "../../FadeInOnScroll";
 import styles from "./Paragraph.module.css";
 
-const Paragraph = ({firstLetter, firstPara, SecondPara}) => {
+const Paragraph = ({ firstLetter, firstPara, SecondPara, ...props }) => {
     return (<>
-            <FadeInOnScroll>
-        <div className={styles.container}>
+        <div {...props} className={styles.container}>
 
-            <div className={styles.TopParaContainer}>
+            <div data-fade-in className={styles.TopParaContainer}>
                 {firstLetter &&
-                <span className={styles.initial}>
-                    <span>{firstLetter}</span>
-                </span>
-                 }<p>{firstPara}</p>
+                    <span className={styles.initial}>
+                        <span>{firstLetter}</span>
+                    </span>
+                }<p>{firstPara}</p>
             </div>
-            {SecondPara && <p>{SecondPara}</p>}
+            {SecondPara &&
+                <div data-fade-in>
+                    <p>{SecondPara}</p>
+                </div>
+            }
         </div>
-            </FadeInOnScroll>
     </>)
 }
 
