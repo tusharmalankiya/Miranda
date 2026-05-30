@@ -74,7 +74,8 @@
 
 .menuOverlay ul li {
   margin: 20px 0;
-  transition: all 0.5s ease-in-out;
+  scale: 0.5;
+  transition: all 0.8s ease-in-out;
 }
 
 .menuOverlay li:nth-child(odd){
@@ -85,6 +86,7 @@
 }
 .menuOverlay.open li{
   transform: translateX(0);
+  scale: 1;
 }
 
 .menuOverlay ul li a {
