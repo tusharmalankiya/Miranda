@@ -45,7 +45,8 @@
 /* --- FULL-SCREEN OVERLAY MENU --- */
 .menuOverlay {
   position: fixed;
-  top: -100%;
+  /* top: -100%; */
+  opacity: 0;
   left: 0;
   width: 100%;
   height: 100dvh;
@@ -54,12 +55,13 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  transition: top 0.5s ease-in-out;
+  transition: opacity 0.5s ease-in-out;
   z-index: 250;
+  top: 0;
 }
 
 .open {
-  top: 0;
+  opacity: 1;
 }
 
 .menuOverlay ul {
@@ -71,6 +73,17 @@
 
 .menuOverlay ul li {
   margin: 20px 0;
+  transition: all 0.5s ease-in-out;
+}
+
+.menuOverlay li:nth-child(odd){
+  transform: translateX(-100%);
+}
+.menuOverlay li:nth-child(even){
+  transform: translateX(100%);
+}
+.menuOverlay.open li{
+  transform: translateX(0);
 }
 
 .menuOverlay ul li a {
