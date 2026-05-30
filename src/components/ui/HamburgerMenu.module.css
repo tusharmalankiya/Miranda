@@ -57,10 +57,12 @@
   align-items: center;
   transition: opacity 0.5s ease-in-out;
   z-index: 250;
+  pointer-events: none;
 }
 
 .open {
   opacity: 1;
+  pointer-events: auto;
 }
 
 .menuOverlay ul {
