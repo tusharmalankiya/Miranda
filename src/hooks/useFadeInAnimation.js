@@ -14,6 +14,10 @@ export function useFadeInAnimation(ref) {
         }
 
         run();
+
+        return () => {
+            ScrollTrigger.getAll().forEach(st => st.kill());
+        };
     }, {
         scope: ref
     })

@@ -7,7 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const Category = ({ categoryTitle, categorySubTitle, Component, status }) => {
     const [isOpen, setIsOpen] = useState(status);
-    const [height, setHeight] = useState(0);
+    const [height, setHeight] = useState(null);
     const contentRef = useRef(null);
 
     useEffect(() => {
@@ -42,11 +42,11 @@ const Category = ({ categoryTitle, categorySubTitle, Component, status }) => {
                 className={`${styles.contentWrapper} ${isOpen ? styles.show : styles.hide
                     }`}
                 style={{
-                    maxHeight: `${height}px`,
+                    maxHeight:  height !== null ? `${height}px` : undefined,
                     opacity: isOpen ? 1 : 0,
                 }}
             >
-                {Component && <Component />}
+                {isOpen && Component && <Component />}
             </div>
         </div>
     </>)

@@ -33,27 +33,27 @@ export function fadeInAnimation(container) {
         }
     });
 
-    setTimeout(() => {
-            ScrollTrigger.refresh();
-        }, 500);
+    // setTimeout(() => {
+    //         ScrollTrigger.refresh();
+    //     }, 500);
 
     // elements.forEach((el) => {
-        // gsap.fromTo(
-        //     elements,
-        //     { opacity: 0, y: 50 },
-        //     {
-        //         opacity: 1,
-        //         y: 0,
-        //         duration: 1,
-        //         ease: "power2.out",
-        //         stagger: 0.07,
-        //         scrollTrigger: {
-        //             trigger: elements,
-        //             start: "top 92%", // when top of element hits 80% of viewport
-        //             // end: "bottom bottom",
-        //             toggleActions: "play none none none", // play when enters, reverse when leaves
-        //         },
-        //     }
-        // );
+    // gsap.fromTo(
+    //     elements,
+    //     { opacity: 0, y: 50 },
+    //     {
+    //         opacity: 1,
+    //         y: 0,
+    //         duration: 1,
+    //         ease: "power2.out",
+    //         stagger: 0.07,
+    //         scrollTrigger: {
+    //             trigger: elements,
+    //             start: "top 92%", // when top of element hits 80% of viewport
+    //             // end: "bottom bottom",
+    //             toggleActions: "play none none none", // play when enters, reverse when leaves
+    //         },
+    //     }
+    // );
     // })
 }
