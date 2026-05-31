@@ -58,7 +58,7 @@ export default ServicesSection;
 
 const ServiceCard = ({ num, heading, content, status = false }) => {
     const [isOpen, setIsOpen] = useState(status);
-    const [height, setHeight] = useState(0);
+    const [height, setHeight] = useState(null);
     const contentRef = useRef(null);
 
     useEffect(() => {
