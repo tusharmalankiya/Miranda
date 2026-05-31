@@ -18,6 +18,7 @@ export function fadeInAnimation(container) {
 
     ScrollTrigger.batch(elements, {
         start: "top bottom",
+        end: "bottom top",
         once: true,
         // markers: true,
 
