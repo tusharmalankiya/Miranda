@@ -1,5 +1,6 @@
-import CountUp from "react-countup";
+// import CountUp from "react-countup";
 import styles from "./MainTitle.module.css";
+import AnimatedCounter from "../AnimatedCounter";
 
 
 const MainTitle = ({ mainTitleName, mainTitleImg, titleSpan }) => {
@@ -15,8 +16,9 @@ const MainTitle = ({ mainTitleName, mainTitleImg, titleSpan }) => {
                         <img src={mainTitleImg} alt="mainTitleImg" />
                     </div>
                 }
-                {titleSpan && <span className={`${styles.mainTitle} ${styles.num}`}>({
-                    (<CountUp
+                {titleSpan && <span className={`${styles.mainTitle} ${styles.num}`}>
+                    {/* ({ */}
+                    {/* (<CountUp
                         start={0}
                         end={titleSpan}
                         duration={2.5}
@@ -25,8 +27,14 @@ const MainTitle = ({ mainTitleName, mainTitleImg, titleSpan }) => {
                         // suffix=")"
                         scrollSpyOnce={true} // only run once
                         formattingFn={(value) => value.toString().padStart(2, "0")}
-                    />)
-                })</span>}
+                    />) */}
+                    (
+                        <AnimatedCounter
+                        end={titleSpan}
+                        />
+                    )
+                {/* }) */}
+                </span>}
             </div>
         </div>
     </>)

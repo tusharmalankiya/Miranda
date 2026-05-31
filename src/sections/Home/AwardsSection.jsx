@@ -3,9 +3,10 @@ import secondImg from "./../../assets/images/2.png";
 import thirdImg from "./../../assets/images/3.png";
 import styles from "./AwardsSection.module.css";
 import Paragraph from "./../../components/ui/Paragraph";
-import CountUp from "react-countup";
+// import CountUp from "react-countup";
 import { useRef } from "react";
 import { useFadeInAnimation } from "../../hooks/useFadeInAnimation";
+import AnimatedCounter from "../../components/AnimatedCounter";
 
 const AwardsSection = () => {
     const container = useRef(null);
@@ -40,21 +41,24 @@ const AwardsSection = () => {
                         <div className={styles.secondRow}>
                             <div data-fade-in className={`${styles.Awardcard} ${styles.AwardcardType1}`}>
                                 <span className={styles.num}>
-                                    <CountUp start={0} end={9} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true} />
+                                    {/* <CountUp start={0} end={9} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true} /> */}
+                                    <AnimatedCounter end={9} padStart={1} />
                                 </span>
                                 <span className={styles.phrase}>site of the day</span>
                                 <span className={styles.title}>awards</span>
                             </div>
                             <div data-fade-in className={`${styles.Awardcard} ${styles.AwardcardType2}`}>
                                 <span className={styles.num}>
-                                    <CountUp start={0} end={1} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true} />
+                                    {/* <CountUp start={0} end={1} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true} /> */}
+                                    <AnimatedCounter end={1} padStart={1} />
                                 </span>
                                 <span className={styles.phrase}>site of the month</span>
                                 <span className={styles.title}>winners</span>
                             </div>
                             <div data-fade-in className={`${styles.Awardcard} ${styles.AwardcardType1}`}>
                                 <span className={styles.num}>
-                                    <CountUp start={0} end={6} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true} />
+                                    {/* <CountUp start={0} end={6} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true} /> */}
+                                    <AnimatedCounter end={6} padStart={1} />
                                 </span>
                                 <span className={styles.phrase}>fwa of the day</span>
                                 <span className={styles.title}>awards</span>
@@ -66,7 +70,8 @@ const AwardsSection = () => {
                         <span data-fade-in className={styles.mainTitle}>awwards</span>
                         <div data-fade-in className={`${styles.Awardcard} ${styles.AwardcardType2}`}>
                             <span className={styles.num}>
-                                <CountUp start={0} end={8} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true} />
+                                {/* <CountUp start={0} end={8} duration={2.5} enableScrollSpy={true} scrollSpyOnce={true} /> */}
+                                <AnimatedCounter end={8} padStart={1} />
                             </span>
                             <span className={styles.phrase}>acclaimed</span>
                             <span className={styles.title}>mentions</span>
